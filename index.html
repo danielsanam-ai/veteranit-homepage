@@ -19,6 +19,14 @@
 <link rel="icon" type="image/png" sizes="32x32" href="./favicon-32.png">
 <link rel="apple-touch-icon" href="./apple-touch-icon.png">
 <meta name="theme-color" content="#080E1A">
+<!-- Google tag (gtag.js) — Google 광고 전환 추적. 전환(문의 접수)은 아래 문의 폼 스크립트에서 보낸다 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18105716207"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'AW-18105716207');
+</script>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&family=DM+Serif+Display:ital@0;1&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
 <style>
 /* ═══════════════════════════════
@@ -1997,6 +2005,8 @@ contactForm.addEventListener('submit', async e => {
     if (!res.ok || String(data.success) !== 'true') throw new Error(data.message || res.status);
     contactForm.reset();
     if (window.vitTrack) vitTrack('contact_submit');
+    // Google 광고 전환: 문의가 실제로 접수됐을 때만 (감사 페이지가 따로 없어서 여기서 보낸다)
+    if (window.gtag) gtag('event', 'conversion', { 'send_to': 'AW-18105716207/EbPlCJmikZ8cEO-bvblD', 'value': 1.0, 'currency': 'KRW' });
     status.className = 'form-status ok';
     status.textContent = '문의가 접수되었습니다. 확인 후 빠르게 연락드리겠습니다.';
   } catch (err) {
