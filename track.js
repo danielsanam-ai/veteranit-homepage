@@ -24,17 +24,29 @@
   if (q.get('notrack') === '0') { try { localStorage.removeItem('vit-notrack'); } catch (e) {} }
   if (!allowed()) { window.vitTrack = function () {}; return; }
 
+  // 광고 꼬리표는 주소의 ?… 뒤에 오지만, 광고 주소를 #library 처럼 걸면 #library?n_media=… 로 # 뒤에 붙기도 한다 → 둘 다 본다
+  var hq = location.hash.indexOf('?') >= 0 ? new URLSearchParams(location.hash.slice(location.hash.indexOf('?') + 1)) : null;
+  function qp(k) { return q.get(k) || (hq && hq.get(k)) || ''; }
+  // 네이버 검색광고: '자동 추적 URL 파라미터'를 켜면 n_media·n_keyword 등이 붙는다. NaPm 의 tr=sa 도 검색광고 표시
+  var naver = !!(qp('n_media') || qp('n_keyword') || qp('n_ad') || qp('n_ad_group') || /(^|\|)tr=sa(\||$)/.test(qp('NaPm')));
+  var google = !!(qp('gclid') || qp('gbraid') || qp('wbraid'));
+
   // 유입 정보: 이번 방문(세션)의 첫 페이지에서 정하고, 광고·캠페인 표시가 있으면 새 유입으로 덮어쓴다.
-  var src, tagged = !!(q.get('gclid') || q.get('gbraid') || q.get('wbraid') || q.get('utm_source') || q.get('utm_medium') || q.get('utm_campaign'));
+  var src, tagged = google || naver || !!(qp('utm_source') || qp('utm_medium') || qp('utm_campaign'));
   try { src = tagged ? null : JSON.parse(ss('vit-src') || 'null'); } catch (e) { src = null; }
   if (!src) {
     var ref = '';
     try { var h = new URL(document.referrer).hostname; if (h && !/(^|\.)veteranit\.co\.kr$|^localhost$/.test(h)) ref = h; } catch (e) {}
-    var um = (q.get('utm_medium') || '').toLowerCase();
+    var um = qp('utm_medium').toLowerCase();
     src = {
-      r: ref, us: q.get('utm_source') || '', um: q.get('utm_medium') || '', uc: q.get('utm_campaign') || '',
-      ad: !!(q.get('gclid') || q.get('gbraid') || q.get('wbraid') || /^(cpc|ppc|paid|paidsearch|paid_search|display|cpm)$/.test(um)),
+      r: ref, us: qp('utm_source'), um: qp('utm_medium'), uc: qp('utm_campaign'),
+      ad: google || naver || /^(cpc|ppc|paid|paidsearch|paid_search|display|cpm)$/.test(um),
     };
+    if (naver) {   // 대시보드 유입 경로에 'naver / 검색광고', 캠페인 칸에 검색 키워드
+      if (!src.us) src.us = 'naver';
+      if (!src.um) src.um = '검색광고';
+      if (!src.uc && qp('n_keyword')) src.uc = '키워드: ' + qp('n_keyword').slice(0, 100);
+    }
     ss('vit-src', JSON.stringify(src));
   }
 
