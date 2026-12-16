@@ -919,17 +919,18 @@ section { position: relative; overflow: hidden; }
 .contact-info { display: flex; flex-direction: column; gap: 32px; }
 .contact-form { display: flex; flex-direction: column; gap: 16px; }
 .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.form-row[hidden] { display: none; }
 .field {
   display: flex;
   flex-direction: column;
   gap: 8px;
 }
 .field label {
-  font-family: var(--ff-mono);
-  font-size: 10px;
-  letter-spacing: 0.15em;
-  text-transform: uppercase;
-  color: rgba(255,255,255,0.4);
+  font-family: var(--ff-body);
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  color: rgba(255,255,255,0.62);
 }
 .field input, .field textarea, .field select {
   background: var(--bg2);
@@ -948,6 +949,8 @@ section { position: relative; overflow: hidden; }
   background-position: calc(100% - 20px) 50%, calc(100% - 15px) 50%; background-size: 5px 5px; background-repeat: no-repeat; padding-right: 40px; }
 .field select option { background: var(--bg2); color: var(--white); }
 .form-note { font-size: 12px; color: var(--gray); line-height: 1.7; }
+.form-sub { margin-top: 8px; padding-top: 16px; border-top: 1px solid var(--border); font-size: 12px; color: var(--cyan); line-height: 1.7; }
+.field textarea { min-height: 150px; }
 .field textarea { min-height: 120px; }
 .form-submit {
   font-family: var(--ff-mono);
@@ -1190,8 +1193,9 @@ footer {
   .mam-grid { grid-template-columns: 1fr; margin-top: 40px; }
   .mam-keys { grid-template-columns: 1fr; }
   .mam-key + .mam-key { padding-left: 0; border-left: none; border-top: 1px solid var(--border); }
-  .footer { grid-template-columns: 1fr; padding: 40px 28px; }
+  footer { grid-template-columns: 1fr; padding: 40px 28px; gap: 24px; }
   .footer-right { align-items: flex-start; }
+  .footer-links { flex-wrap: wrap; gap: 12px 20px; }
   .delivery { padding: 80px 28px; }
   .hstat { padding: 20px 16px; }
   .form-row { grid-template-columns: 1fr; }
@@ -1915,21 +1919,108 @@ nav {
         <input id="f-email" name="email" type="email" placeholder="hello@example.com" required>
       </div>
     </div>
-    <div class="field">
-      <label for="f-item">관심 제품</label>
-      <select id="f-item" name="관심 제품">
-        <option value="">선택해 주세요 (선택 사항)</option>
-        <option>LTO 드라이브 (데스크톱 · 랙마운트)</option>
-        <option>테이프 라이브러리</option>
-        <option>Metus 소프트웨어 (INGEST · MAM)</option>
-        <option>TapeVault</option>
-        <option>LTO 테이프 미디어</option>
-        <option>기타 · 아직 모름</option>
-      </select>
+    <div class="form-row">
+      <div class="field">
+        <label for="f-type">문의 유형</label>
+        <select id="f-type" name="문의 유형">
+          <option>구매 · 견적</option>
+          <option>제품 · 구성 상담</option>
+          <option>기술 지원 · A/S</option>
+          <option>기타 문의</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="f-item">관심 제품</label>
+        <select id="f-item" name="관심 제품">
+          <option value="">선택해 주세요</option>
+          <option>LTO 드라이브 (데스크톱 · 랙마운트)</option>
+          <option>테이프 라이브러리</option>
+          <option>Metus 소프트웨어 (INGEST · MAM)</option>
+          <option>TapeVault</option>
+          <option>LTO 테이프 미디어</option>
+          <option>기타 · 아직 모름</option>
+        </select>
+      </div>
     </div>
+
+    <p class="form-sub">// 사용 환경 — 아는 만큼만 적어 주세요. 맞는 연결 방식과 구성을 정확히 안내드릴 수 있습니다.</p>
+    <div class="form-row">
+      <div class="field">
+        <label for="f-os">연결할 컴퓨터 운영체제</label>
+        <select id="f-os" name="운영체제">
+          <option value="">선택해 주세요</option>
+          <option>Windows</option>
+          <option>macOS</option>
+          <option>Linux</option>
+          <option>Windows Server</option>
+          <option>아직 모름 · 여러 대</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="f-osver">운영체제 버전</label>
+        <input id="f-osver" name="운영체제 버전" type="text" placeholder="예: Windows 11 / macOS 15 Sequoia">
+      </div>
+    </div>
+    <div class="form-row" id="f-mac-row" hidden>
+      <div class="field">
+        <label for="f-mac">Mac 종류</label>
+        <select id="f-mac" name="Mac 종류">
+          <option value="">선택해 주세요</option>
+          <option>Apple 실리콘 (M1 ~ M4)</option>
+          <option>Intel Mac</option>
+          <option>모름</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="f-macmodel">Mac 모델</label>
+        <input id="f-macmodel" name="Mac 모델" type="text" placeholder="예: Mac Studio 2023, MacBook Pro 14">
+      </div>
+    </div>
+    <div class="form-row">
+      <div class="field">
+        <label for="f-port">연결 방식</label>
+        <select id="f-port" name="연결 방식">
+          <option value="">선택해 주세요</option>
+          <option>Thunderbolt · USB4</option>
+          <option>SAS (서버 · SAS 카드)</option>
+          <option>Fibre Channel</option>
+          <option>네트워크 (Ethernet)</option>
+          <option>모름 · 추천 원함</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="f-size">보관할 데이터 용량</label>
+        <select id="f-size" name="데이터 용량">
+          <option value="">선택해 주세요</option>
+          <option>10TB 미만</option>
+          <option>10 ~ 50TB</option>
+          <option>50 ~ 200TB</option>
+          <option>200TB 이상</option>
+          <option>모름</option>
+        </select>
+      </div>
+    </div>
+    <div class="form-row">
+      <div class="field">
+        <label for="f-qty">필요 수량</label>
+        <input id="f-qty" name="필요 수량" type="text" placeholder="예: 드라이브 1대, 테이프 20개">
+      </div>
+      <div class="field">
+        <label for="f-when">희망 시기</label>
+        <select id="f-when" name="희망 시기">
+          <option value="">선택해 주세요</option>
+          <option>급함 (2주 이내)</option>
+          <option>1개월 이내</option>
+          <option>3개월 이내</option>
+          <option>예산 · 일정 검토 중</option>
+        </select>
+      </div>
+    </div>
+
     <div class="field">
-      <label for="f-msg">문의 내용 *</label>
-      <textarea id="f-msg" name="문의 내용" placeholder="도입 규모, 보관할 데이터 용량, 사용 중인 장비 등을 적어주시면 더 정확히 안내드립니다." required></textarea>
+      <label for="f-msg">문의 내용 · 기타 요청사항 *</label>
+      <textarea id="f-msg" name="문의 내용" placeholder="궁금한 점이나 요청사항을 자유롭게 적어 주세요.
+예: 사용 중인 장비(드라이브 모델, 백업 프로그램), 기존 테이프 세대, 원하는 백업 방식, 설치 지역 등" required></textarea>
     </div>
     <p class="form-note">가격은 환율과 재고에 따라 자주 바뀌어 홈페이지에 싣지 않습니다. 문의 주시면 구성에 맞춘 최신 견적을 보내드립니다.</p>
     <button class="form-submit" type="submit">제출하기</button>
@@ -1994,7 +2085,9 @@ contactForm.addEventListener('submit', async e => {
   status.textContent = '';
   try {
     const body = Object.fromEntries(new FormData(contactForm));
-    body._subject = '[베테랑아이티 홈페이지] ' + (body['회사·기관'] || body['이름']) + ' 문의';
+    for (const k of Object.keys(body)) if (k !== '_honey' && !String(body[k]).trim()) delete body[k];   // 비운 칸은 메일에서 뺀다
+    if (body['운영체제'] !== 'macOS') { delete body['Mac 종류']; delete body['Mac 모델']; }
+    body._subject = '[베테랑아이티 홈페이지] ' + (body['문의 유형'] || '') + ' · ' + (body['회사·기관'] || body['이름']) + ' 문의';
     body._template = 'table';
     const res = await fetch('https://formsubmit.co/ajax/xantus@naver.com', {
       method: 'POST',
@@ -2017,6 +2110,18 @@ contactForm.addEventListener('submit', async e => {
     btn.textContent = '제출하기';
   }
 });
+
+// 문의 폼: macOS 를 고르면 Mac 종류·모델 칸을 보인다
+const osSel = document.getElementById('f-os'), macRow = document.getElementById('f-mac-row');
+const osVer = document.getElementById('f-osver');
+osSel.addEventListener('change', () => {
+  macRow.hidden = osSel.value !== 'macOS';
+  osVer.placeholder = osSel.value === 'macOS' ? '예: macOS 15 Sequoia, 14 Sonoma'
+    : osSel.value === 'Linux' ? '예: Ubuntu 24.04, Rocky Linux 9'
+    : osSel.value === 'Windows Server' ? '예: Windows Server 2022'
+    : osSel.value === 'Windows' ? '예: Windows 11, Windows 10' : '예: Windows 11 / macOS 15 Sequoia';
+});
+contactForm.addEventListener('reset', () => setTimeout(() => osSel.dispatchEvent(new Event('change'))));
 
 // 휴대폰 고정 버튼: 문의 섹션이 화면에 있으면 숨긴다 (폼을 가리지 않게)
 const mbar = document.getElementById('mbar');
