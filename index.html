@@ -44,7 +44,7 @@
   --cyan2:     #00E5FF;
   --gold:      #E8A020;
   --white:     #FFFFFF;
-  --gray:      rgba(255,255,255,0.55);
+  --gray:      rgba(255,255,255,0.85);
   --gray2:     rgba(255,255,255,0.12);
   --border:    rgba(0,198,255,0.15);
   --ff-head:   'DM Serif Display', serif;
@@ -227,7 +227,7 @@ nav {
   font-family: var(--ff-mono);
   font-size: clamp(14px, 1.5vw, 18px);
   letter-spacing: 0.15em;
-  color: rgba(255,255,255,0.2);
+  color: rgba(255,255,255,0.72);
   text-transform: uppercase;
   margin-bottom: 36px;
   opacity: 0; animation: up .7s ease .28s forwards;
@@ -286,7 +286,7 @@ nav {
   font-family: var(--ff-mono);
   font-size: 10px;
   letter-spacing: 0.08em;
-  color: rgba(255,255,255,0.4);
+  color: rgba(255,255,255,0.72);
   padding: 5px 14px;
   border: 1px solid rgba(255,255,255,0.1);
   background: rgba(255,255,255,0.03);
@@ -410,9 +410,9 @@ section[id] { scroll-margin-top: 72px; }
 }
 .hstat-l {
   font-size: 11px;
-  font-weight: 300;
+  font-weight: 400;
   letter-spacing: 0.1em;
-  color: rgba(255,255,255,0.35);
+  color: rgba(255,255,255,0.72);
   text-transform: uppercase;
 }
 
@@ -507,7 +507,7 @@ section { position: relative; overflow: hidden; }
   font-family: var(--ff-mono);
   font-size: 10px;
   letter-spacing: 0.2em;
-  color: rgba(255,255,255,0.2);
+  color: rgba(255,255,255,0.72);
 }
 .prod-tag {
   font-family: var(--ff-mono);
@@ -605,7 +605,7 @@ section { position: relative; overflow: hidden; }
   font-size: 11px;
   letter-spacing: 0.04em;
   line-height: 1.8;
-  color: rgba(255,255,255,0.3);
+  color: rgba(255,255,255,0.72);
 }
 @media (max-width: 900px) {
   .library { padding: 80px 28px; }
@@ -792,7 +792,7 @@ section { position: relative; overflow: hidden; }
   color: var(--cyan);
   margin-bottom: 4px;
 }
-.mam-key-l { font-size: 11px; line-height: 1.6; color: rgba(255,255,255,0.45); }
+.mam-key-l { font-size: 11px; line-height: 1.6; color: rgba(255,255,255,0.72); }
 .mam-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -832,7 +832,7 @@ section { position: relative; overflow: hidden; }
   font-family: var(--ff-mono);
   font-size: 10px;
   letter-spacing: 0.15em;
-  color: rgba(255,255,255,0.35);
+  color: rgba(255,255,255,0.72);
   margin-right: 8px;
 }
 
@@ -874,7 +874,7 @@ section { position: relative; overflow: hidden; }
   font-family: var(--ff-mono);
   font-size: 10px;
   letter-spacing: 0.1em;
-  color: rgba(255,255,255,0.6);
+  color: rgba(255,255,255,0.85);
 }
 .del-feature { grid-column: span 2; grid-row: span 2; }
 .del-feature img { filter: brightness(0.75) saturate(0.85); }
@@ -901,7 +901,7 @@ section { position: relative; overflow: hidden; }
   margin-top: 24px;
   font-family: var(--ff-mono);
   font-size: 11px;
-  color: rgba(255,255,255,0.3);
+  color: rgba(255,255,255,0.72);
   letter-spacing: 0.08em;
 }
 
@@ -930,7 +930,7 @@ section { position: relative; overflow: hidden; }
   font-size: 12px;
   font-weight: 500;
   letter-spacing: 0.02em;
-  color: rgba(255,255,255,0.62);
+  color: rgba(255,255,255,0.85);
 }
 .field input, .field textarea, .field select {
   background: var(--bg2);
@@ -948,6 +948,7 @@ section { position: relative; overflow: hidden; }
   background-image: linear-gradient(45deg, transparent 50%, var(--cyan) 50%), linear-gradient(135deg, var(--cyan) 50%, transparent 50%);
   background-position: calc(100% - 20px) 50%, calc(100% - 15px) 50%; background-size: 5px 5px; background-repeat: no-repeat; padding-right: 40px; }
 .field select option { background: var(--bg2); color: var(--white); }
+.field input::placeholder, .field textarea::placeholder { color: rgba(255,255,255,0.55); opacity: 1; }
 .form-note { font-size: 12px; color: var(--gray); line-height: 1.7; }
 .form-sub { margin-top: 8px; padding-top: 16px; border-top: 1px solid var(--border); font-size: 12px; color: var(--cyan); line-height: 1.7; }
 .field textarea { min-height: 150px; }
@@ -993,11 +994,11 @@ footer {
   font-family: var(--ff-mono);
   font-size: 12px;
   letter-spacing: 0.08em;
-  color: rgba(255,255,255,0.6);
+  color: rgba(255,255,255,0.85);
 }
 .footer-copy {
   font-size: 11px;
-  color: rgba(255,255,255,0.25);
+  color: rgba(255,255,255,0.72);
   letter-spacing: 0.05em;
 }
 .footer-right {
@@ -1016,7 +1017,7 @@ footer {
   font-size: 10px;
   letter-spacing: 0.12em;
   text-transform: uppercase;
-  color: rgba(255,255,255,0.35);
+  color: rgba(255,255,255,0.72);
   text-decoration: none;
   transition: color .2s;
 }
