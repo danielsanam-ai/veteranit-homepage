@@ -950,6 +950,9 @@ section { position: relative; overflow: hidden; }
 .field select option { background: var(--bg2); color: var(--white); }
 .field input::placeholder, .field textarea::placeholder { color: rgba(255,255,255,0.55); opacity: 1; }
 .form-note { font-size: 12px; color: var(--gray); line-height: 1.7; }
+.field-hint { font-size: 12px; color: var(--cyan); line-height: 1.7; }
+.field-hint:empty { display: none; }
+.field[hidden] { display: none; }
 .form-sub { margin-top: 8px; padding-top: 16px; border-top: 1px solid var(--border); font-size: 12px; color: var(--cyan); line-height: 1.7; }
 .field textarea { min-height: 150px; }
 .field textarea { min-height: 120px; }
@@ -1962,6 +1965,16 @@ nav {
         <input id="f-osver" name="운영체제 버전" type="text" placeholder="예: Windows 11 / macOS 15 Sequoia">
       </div>
     </div>
+    <div class="field" id="f-pc-row" hidden>
+      <label for="f-pc">컴퓨터 형태</label>
+      <select id="f-pc" name="컴퓨터 형태">
+        <option value="">선택해 주세요</option>
+        <option>데스크탑 · 워크스테이션</option>
+        <option>노트북</option>
+        <option>서버</option>
+        <option>모름</option>
+      </select>
+    </div>
     <div class="form-row" id="f-mac-row" hidden>
       <div class="field">
         <label for="f-mac">Mac 종류</label>
@@ -1980,14 +1993,15 @@ nav {
     <div class="form-row">
       <div class="field">
         <label for="f-port">연결 방식</label>
-        <select id="f-port" name="연결 방식">
+        <select id="f-port" name="연결 방식" aria-describedby="f-port-hint">
           <option value="">선택해 주세요</option>
-          <option>Thunderbolt · USB4</option>
-          <option>SAS (서버 · SAS 카드)</option>
-          <option>Fibre Channel</option>
-          <option>네트워크 (Ethernet)</option>
-          <option>모름 · 추천 원함</option>
+          <option value="SAS">SAS (데스크탑 · 서버)</option>
+          <option value="Thunderbolt · USB4">Thunderbolt · USB4 (노트북 · Mac)</option>
+          <option value="Fibre Channel">Fibre Channel</option>
+          <option value="네트워크 (Ethernet)">네트워크 (Ethernet)</option>
+          <option value="모름 · 추천 원함">모름 · 추천 원함</option>
         </select>
+        <p class="field-hint" id="f-port-hint" aria-live="polite"></p>
       </div>
       <div class="field">
         <label for="f-size">보관할 데이터 용량</label>
@@ -2088,6 +2102,7 @@ contactForm.addEventListener('submit', async e => {
     const body = Object.fromEntries(new FormData(contactForm));
     for (const k of Object.keys(body)) if (k !== '_honey' && !String(body[k]).trim()) delete body[k];   // 비운 칸은 메일에서 뺀다
     if (body['운영체제'] !== 'macOS') { delete body['Mac 종류']; delete body['Mac 모델']; }
+    if (!pcOs()) delete body['컴퓨터 형태'];
     body._subject = '[베테랑아이티 홈페이지] ' + (body['문의 유형'] || '') + ' · ' + (body['회사·기관'] || body['이름']) + ' 문의';
     body._template = 'table';
     const res = await fetch('https://formsubmit.co/ajax/xantus@naver.com', {
@@ -2117,11 +2132,37 @@ const osSel = document.getElementById('f-os'), macRow = document.getElementById(
 const osVer = document.getElementById('f-osver');
 osSel.addEventListener('change', () => {
   macRow.hidden = osSel.value !== 'macOS';
+  pcRow.hidden = !pcOs();
+  if (pcRow.hidden) pcSel.value = '';
   osVer.placeholder = osSel.value === 'macOS' ? '예: macOS 15 Sequoia, 14 Sonoma'
     : osSel.value === 'Linux' ? '예: Ubuntu 24.04, Rocky Linux 9'
     : osSel.value === 'Windows Server' ? '예: Windows Server 2022'
     : osSel.value === 'Windows' ? '예: Windows 11, Windows 10' : '예: Windows 11 / macOS 15 Sequoia';
 });
+
+// 문의 폼: 컴퓨터에 맞는 연결 방식을 권장한다 (데스크탑·서버 = SAS, 노트북·Mac = Thunderbolt)
+const pcSel = document.getElementById('f-pc'), pcRow = document.getElementById('f-pc-row');
+const portSel = document.getElementById('f-port'), portHint = document.getElementById('f-port-hint');
+const TB = 'Thunderbolt · USB4';
+[...portSel.options].forEach(o => { o.dataset.label = o.textContent; });
+function pcOs() { return osSel.value === 'Windows' || osSel.value === 'Linux'; }
+function updatePort() {
+  const os = osSel.value, pc = pcSel.value, port = portSel.value;
+  const laptop = pc === '노트북', desktop = pc.startsWith('데스크탑'), server = pc === '서버' || os === 'Windows Server';
+  const best = laptop || os === 'macOS' ? TB : desktop || server ? 'SAS' : '';
+  [...portSel.options].forEach(o => {
+    o.textContent = best && o.value === best ? o.value + ' — 권장' : o.dataset.label;
+  });
+  let hint = '';
+  if (laptop && port === 'SAS') hint = '노트북에는 SAS 카드를 직접 꽂을 수 없어 Thunderbolt 연결을 권장합니다.';
+  else if (laptop) hint = '노트북은 Thunderbolt 연결을 권장합니다. USB-C 단자라도 Thunderbolt가 아닐 수 있으니, 노트북 모델명을 문의 내용에 적어 주시면 확인해 드립니다.';
+  else if (os === 'macOS') hint = 'Mac은 Thunderbolt 연결을 권장합니다.';
+  else if (desktop) hint = '데스크탑은 SAS 연결을 권장합니다. SAS 카드(PCIe)가 필요하며, 없으시면 함께 견적해 드립니다.';
+  else if (server) hint = '서버는 SAS 연결을 권장합니다. SAS 카드가 없으시면 함께 견적해 드립니다.';
+  else if (pcOs()) hint = '데스크탑은 SAS, 노트북은 Thunderbolt 연결을 권장합니다.';
+  portHint.textContent = hint;
+}
+[osSel, pcSel, portSel].forEach(el => el.addEventListener('change', updatePort));
 contactForm.addEventListener('reset', () => setTimeout(() => osSel.dispatchEvent(new Event('change'))));
 
 // 휴대폰 고정 버튼: 문의 섹션이 화면에 있으면 숨긴다 (폼을 가리지 않게)
