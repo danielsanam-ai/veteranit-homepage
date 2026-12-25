@@ -1288,6 +1288,66 @@ nav {
   .mbar-ask { color: var(--bg); background: var(--cyan); }
 }
 
+/* ═══════════════════════════════
+   휴대폰: 바로가기 · 옆으로 넘기기 · 접기
+═══════════════════════════════ */
+.jump, .swipe-bar { display: none; }
+@media (max-width: 900px) {
+  .jump {
+    display: flex; position: sticky; top: 68px; z-index: 99; height: 46px; padding: 0 12px;
+    overflow-x: auto; scrollbar-width: none; background: rgba(8,14,26,0.96); border-bottom: 1px solid var(--border);
+  }
+  .jump::-webkit-scrollbar { display: none; }
+  .jump a {
+    flex: 1 0 auto; display: flex; align-items: center; justify-content: center; padding: 0 9px;
+    font-size: 13px; font-weight: 500; color: var(--gray); text-decoration: none; white-space: nowrap;
+    border-bottom: 2px solid transparent;
+  }
+  .jump a.on { color: var(--cyan); border-bottom-color: var(--cyan); }
+  section[id] { scroll-margin-top: 113px; }
+
+  .about, .delivery, .products, .library, .solution, .software, .tapevault, .contact { padding-top: 60px; padding-bottom: 60px; }
+  .delivery-grid { margin-top: 32px; }
+  .products-header, .tv-header, .tv-screenshot { margin-bottom: 32px; }
+  .solution-grid { padding: 0; margin-top: 32px; gap: 28px; }
+  .solution-points { gap: 0; }
+  .mam-keys { grid-template-columns: repeat(3, 1fr); }
+  .mam-key { padding: 14px 8px 14px 0; }
+  .mam-key + .mam-key { padding-left: 10px; border-top: none; border-left: 1px solid var(--border); }
+  .mam-grid { margin-top: 28px; }
+  .mam-block + .mam-block { margin-top: 48px; padding-top: 48px; }
+  .spec-row { margin-top: 36px; }
+  .spec-cell { padding: 16px 0; }
+  .prod-group + .prod-group { margin-top: 36px; }
+  .lib-feature .lib-img { height: 200px; }
+  .lib-feature { margin-top: 24px; }
+  .solution { padding-left: 28px; padding-right: 28px; }
+
+  .js .lib-grid, .js .lib-grid.two {
+    display: flex; gap: 10px; margin: 0 -28px; padding: 0 28px; overflow-x: auto;
+    scroll-snap-type: x mandatory; scroll-padding: 0 28px; scrollbar-width: none;
+  }
+  .js .lib-grid::-webkit-scrollbar { display: none; }
+  .js .lib-grid .lib-card { flex: 0 0 min(84%, 320px); scroll-snap-align: start; padding: 24px 20px; }
+  .js .lib-grid .lib-card .lib-desc { min-height: 0; }
+  .js .lib-grid .lib-spec { margin-top: auto; }
+  .swipe-bar { display: flex; align-items: center; gap: 7px; margin-top: 14px; font-size: 12px; color: var(--gray); }
+  .swipe-bar i { width: 7px; height: 7px; border-radius: 50%; background: rgba(255,255,255,0.28); transition: background .2s; }
+  .swipe-bar i.on { background: var(--cyan); }
+  .swipe-bar span { margin-left: auto; }
+
+  .js .fold { display: block; padding: 0; background: none; border: none; border-bottom: 1px solid var(--border); }
+  .js .fold .fold-t {
+    display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 52px; margin: 0;
+    font-size: 14px; color: var(--white); cursor: pointer;
+  }
+  .js .fold .fold-t::after { content: '+'; font-size: 20px; font-weight: 400; color: var(--cyan); }
+  .js .fold.open .fold-t::after { content: '−'; }
+  .js .fold .fold-d { display: none; padding-bottom: 18px; font-size: 13.5px; }
+  .js .fold.open .fold-d { display: block; }
+  .js .fold .mam-feat-n, .js .fold .sol-num, .js .fold .tv-icon { display: none; }
+}
+
 </style>
 </head>
 <body>
@@ -1302,14 +1362,23 @@ nav {
   </a>
   <ul class="nav-links">
     <li><a href="#about">회사소개</a></li>
+    <li><a href="#delivery">납품실적</a></li>
     <li><a href="#products">제품</a></li>
     <li><a href="#library">라이브러리</a></li>
     <li><a href="#solution">솔루션</a></li>
     <li><a href="#tapevault">TapeVault</a></li>
-    <li><a href="#delivery">납품실적</a></li>
     <li><a href="#contact" class="nav-cta">문의하기</a></li>
   </ul>
 </nav>
+
+<!-- 휴대폰: 구역 바로가기 -->
+<div class="jump" id="jump" role="navigation" aria-label="구역 바로가기">
+  <a href="#delivery">납품실적</a>
+  <a href="#products">드라이브</a>
+  <a href="#library">라이브러리</a>
+  <a href="#software">Metus</a>
+  <a href="#tapevault">TapeVault</a>
+</div>
 
 
 
@@ -1415,6 +1484,41 @@ nav {
       </div>
     </div>
   </div>
+</section>
+
+<!-- DELIVERY -->
+<section class="delivery reveal" id="delivery">
+  <p class="sec-label">납품 실적</p>
+  <h2 class="sec-title">현장에서<br><em>검증된</em> 솔루션</h2>
+  <div class="delivery-grid">
+    <div class="del-item del-feature">
+      <img src="./img/delivery/muhyeongwon-2026.jpg" alt="한국무형원 납품 - SymplyPRO LTO 드라이브와 TapeVault 아카이브 시스템">
+      <div class="del-overlay">
+        <div>
+          <span class="del-tag">NEW · 2026</span>
+          <div class="del-title">한국무형원</div>
+          <span class="del-label">SymplyPRO LTO 드라이브 + TapeVault 아카이브 구축</span>
+        </div>
+      </div>
+    </div>
+    <div class="del-item">
+      <img src="./img/delivery/case-01.jpg" alt="납품사례 1">
+      <div class="del-overlay"><span class="del-label">납품 사례 01</span></div>
+    </div>
+    <div class="del-item">
+      <img src="./img/delivery/case-02.jpg" alt="납품사례 2">
+      <div class="del-overlay"><span class="del-label">납품 사례 02</span></div>
+    </div>
+    <div class="del-item">
+      <img src="./img/delivery/case-03.jpg" alt="납품사례 3">
+      <div class="del-overlay"><span class="del-label">납품 사례 03</span></div>
+    </div>
+    <div class="del-item">
+      <img src="./img/delivery/case-04.jpg" alt="납품사례 4">
+      <div class="del-overlay"><span class="del-label">납품 사례 04</span></div>
+    </div>
+  </div>
+  <p class="delivery-note">※ 일부 고객사는 보안 정책에 따라 비공개로 표기합니다. 납품 레퍼런스가 필요하신 경우 직접 문의해 주세요.</p>
 </section>
 
 <!-- PRODUCTS -->
@@ -1836,41 +1940,6 @@ nav {
   </div>
 </section>
 
-<!-- DELIVERY -->
-<section class="delivery reveal" id="delivery">
-  <p class="sec-label">납품 실적</p>
-  <h2 class="sec-title">현장에서<br><em>검증된</em> 솔루션</h2>
-  <div class="delivery-grid">
-    <div class="del-item del-feature">
-      <img src="./img/delivery/muhyeongwon-2026.jpg" alt="한국무형원 납품 - SymplyPRO LTO 드라이브와 TapeVault 아카이브 시스템">
-      <div class="del-overlay">
-        <div>
-          <span class="del-tag">NEW · 2026</span>
-          <div class="del-title">한국무형원</div>
-          <span class="del-label">SymplyPRO LTO 드라이브 + TapeVault 아카이브 구축</span>
-        </div>
-      </div>
-    </div>
-    <div class="del-item">
-      <img src="./img/delivery/case-01.jpg" alt="납품사례 1">
-      <div class="del-overlay"><span class="del-label">납품 사례 01</span></div>
-    </div>
-    <div class="del-item">
-      <img src="./img/delivery/case-02.jpg" alt="납품사례 2">
-      <div class="del-overlay"><span class="del-label">납품 사례 02</span></div>
-    </div>
-    <div class="del-item">
-      <img src="./img/delivery/case-03.jpg" alt="납품사례 3">
-      <div class="del-overlay"><span class="del-label">납품 사례 03</span></div>
-    </div>
-    <div class="del-item">
-      <img src="./img/delivery/case-04.jpg" alt="납품사례 4">
-      <div class="del-overlay"><span class="del-label">납품 사례 04</span></div>
-    </div>
-  </div>
-  <p class="delivery-note">※ 일부 고객사는 보안 정책에 따라 비공개로 표기합니다. 납품 레퍼런스가 필요하신 경우 직접 문의해 주세요.</p>
-</section>
-
 <!-- CONTACT -->
 <section class="contact reveal" id="contact">
   <div class="contact-info">
@@ -2070,6 +2139,63 @@ nav {
 </footer>
 
 <script>
+// 휴대폰: 구역 바로가기 · 제품 옆으로 넘기기 · 상세 설명 접기 (PC 화면은 그대로)
+(function () {
+  document.documentElement.classList.add('js');
+  const small = matchMedia('(max-width: 900px)');
+  // 상세 설명 접기
+  const folds = [];
+  document.querySelectorAll('.mam-feat, .tv-feature, .sol-point, .spec-row:not(.two) .spec-cell').forEach(el => {
+    const t = el.querySelector('.mam-feat-t, .tv-feat-title, .sol-title, .spec-cell-t');
+    const d = el.querySelector('.mam-feat-d, .tv-feat-desc, .sol-desc, .spec-cell-d');
+    if (!t || !d) return;
+    el.classList.add('fold'); t.classList.add('fold-t'); d.classList.add('fold-d');
+    const toggle = () => { if (small.matches) t.setAttribute('aria-expanded', el.classList.toggle('open')); };
+    t.addEventListener('click', toggle);
+    t.addEventListener('keydown', e => { if (small.matches && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); toggle(); } });
+    folds.push([el, t]);
+  });
+  // 제품 옆으로 넘기기: 몇 번째 카드인지 점과 숫자로 보인다
+  const grids = [...document.querySelectorAll('.lib-grid')];
+  grids.forEach(g => {
+    const cards = [...g.children], bar = document.createElement('div');
+    bar.className = 'swipe-bar'; bar.setAttribute('aria-hidden', 'true');
+    bar.innerHTML = cards.map(() => '<i></i>').join('') + '<span></span>';
+    g.after(bar);
+    const show = () => {
+      const end = g.scrollLeft + g.clientWidth >= g.scrollWidth - 4;
+      let n = 0;
+      cards.forEach((c, i) => { if (c.offsetLeft - cards[0].offsetLeft <= g.scrollLeft + c.offsetWidth / 2) n = i; });
+      if (end && g.scrollLeft > 0) n = cards.length - 1;
+      bar.querySelectorAll('i').forEach((x, i) => x.classList.toggle('on', i === n));
+      bar.lastChild.textContent = (n ? '' : '옆으로 밀어 보세요 → ') + (n + 1) + ' / ' + cards.length;
+    };
+    g.addEventListener('scroll', show, { passive: true }); show();
+  });
+  function mode() {
+    folds.forEach(([el, t]) => {
+      if (small.matches) { t.setAttribute('role', 'button'); t.tabIndex = 0; t.setAttribute('aria-expanded', el.classList.contains('open')); }
+      else ['role', 'tabindex', 'aria-expanded'].forEach(a => t.removeAttribute(a));
+    });
+    grids.forEach(g => { if (small.matches) g.tabIndex = 0; else g.removeAttribute('tabindex'); });
+  }
+  small.addEventListener('change', mode); mode();
+  // 지금 보는 구역 표시
+  const jump = document.getElementById('jump'), links = [...jump.children];
+  if ('IntersectionObserver' in window) {
+    const io = new IntersectionObserver(es => es.forEach(e => {
+      if (!e.isIntersecting) return;
+      links.forEach(a => {
+        const on = a.hash === '#' + e.target.id;
+        a.classList.toggle('on', on);
+        if (on) { a.setAttribute('aria-current', 'true'); jump.scrollTo({ left: a.offsetLeft - (jump.clientWidth - a.offsetWidth) / 2, behavior: 'smooth' }); }
+        else a.removeAttribute('aria-current');
+      });
+    }), { rootMargin: '-30% 0px -69% 0px' });
+    document.querySelectorAll('section').forEach(x => io.observe(x));
+  }
+})();
+
 // Scroll reveal
 const observer = new IntersectionObserver((entries) => {
   entries.forEach(e => {
