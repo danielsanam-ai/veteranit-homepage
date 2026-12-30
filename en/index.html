@@ -1,0 +1,2372 @@
+<!DOCTYPE html>
+<!-- 자동 생성: tools/build_en.py 가 index.html 에서 만든다. 이 파일은 직접 고치지 말 것 -->
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Veteran IT | LTO Tape Drives, Tape Libraries & Data Archiving — Seoul, Korea</title>
+<meta name="description" content="Authorized Symply and Metus reseller in Seoul, Korea: SymplyPRO LTO tape drives, tape libraries and Metus media software. Consultation and quotes for broadcast, public-sector and medical data backup and archiving.">
+<link rel="canonical" href="https://veteranit.co.kr/en/">
+<link rel="alternate" hreflang="ko" href="https://veteranit.co.kr/">
+<link rel="alternate" hreflang="en" href="https://veteranit.co.kr/en/">
+<link rel="alternate" hreflang="x-default" href="https://veteranit.co.kr/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Veteran IT">
+<meta property="og:title" content="Veteran IT | LTO Tape Drives, Tape Libraries & Data Archiving — Seoul, Korea">
+<meta property="og:description" content="Authorized Symply and Metus reseller in Seoul, Korea: SymplyPRO LTO tape drives, tape libraries and Metus media software. Consultation and quotes for broadcast, public-sector and medical data backup and archiving.">
+<meta property="og:url" content="https://veteranit.co.kr/en/">
+<meta property="og:image" content="https://veteranit.co.kr/img/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta name="theme-color" content="#080E1A">
+<!-- Google tag (gtag.js) — Google 광고 전환 추적. 전환(문의 접수)은 아래 문의 폼 스크립트에서 보낸다 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18105716207"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'AW-18105716207');
+</script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&family=DM+Serif+Display:ital@0;1&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+/* ═══════════════════════════════
+   RESET & ROOT
+═══════════════════════════════ */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --bg:        #080E1A;
+  --bg2:       #0D1525;
+  --bg3:       #111E33;
+  --navy:      #0B1F3A;
+  --blue:      #1A5EB8;
+  --cyan:      #00C6FF;
+  --cyan2:     #00E5FF;
+  --gold:      #E8A020;
+  --white:     #FFFFFF;
+  --gray:      rgba(255,255,255,0.85);
+  --gray2:     rgba(255,255,255,0.12);
+  --border:    rgba(0,198,255,0.15);
+  --ff-head:   'DM Serif Display', serif;
+  --ff-mono:   'Space Mono', monospace;
+  --ff-body:   'Noto Sans KR', sans-serif;
+}
+
+html { scroll-behavior: smooth; max-width: 1400px; margin: 0 auto; }
+body {
+  font-family: var(--ff-body);
+  background: var(--bg);
+  color: var(--white);
+  overflow-x: hidden;
+  line-height: 1.6;
+}
+
+/* ═══════════════════════════════
+   SCROLLBAR
+═══════════════════════════════ */
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: var(--bg); }
+::-webkit-scrollbar-thumb { background: var(--cyan); border-radius: 2px; }
+
+/* ═══════════════════════════════
+   NOISE OVERLAY
+═══════════════════════════════ */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.03'/%3E%3C/svg%3E");
+  pointer-events: none;
+  z-index: 9999;
+  opacity: 0.4;
+}
+
+/* ═══════════════════════════════
+   NAV
+═══════════════════════════════ */
+nav {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 60px;
+  height: 72px;
+  background: rgba(8,14,26,0.85);
+  backdrop-filter: blur(20px);
+  border-bottom: 1px solid var(--border);
+}
+.nav-logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+}
+.nav-logo img { height: 36px; }
+.nav-logo-text {
+  font-family: var(--ff-mono);
+  font-size: 13px;
+  letter-spacing: 0.08em;
+  color: var(--white);
+  line-height: 1.3;
+}
+.nav-logo-text small {
+  display: block;
+  font-size: 10px;
+  color: var(--cyan);
+  letter-spacing: 0.15em;
+}
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 36px;
+  list-style: none;
+}
+.nav-links a {
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--gray);
+  text-decoration: none;
+  transition: color .2s;
+}
+.nav-links a:hover { color: var(--cyan); }
+.nav-cta {
+  font-family: var(--ff-mono);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: var(--bg) !important;
+  background: var(--cyan);
+  padding: 8px 20px !important;
+  transition: background .2s !important;
+}
+.nav-cta:hover { background: var(--cyan2); color: var(--bg) !important; }
+
+/* ═══════════════════════════════
+   HERO
+═══════════════════════════════ */
+.hero {
+  position: relative;
+  min-height: auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  padding: 60px 60px 0;
+  overflow: hidden;
+}
+
+/* 배경 효과 */
+.hero-glow {
+  position: absolute;
+  border-radius: 50%;
+  pointer-events: none;
+  filter: blur(100px);
+}
+.hg1 { width: 600px; height: 600px; background: rgba(26,94,184,0.25); top: -200px; right: -100px; }
+.hg2 { width: 350px; height: 350px; background: rgba(0,198,255,0.1); bottom: 0; left: 200px; }
+.hero-grid {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(0,198,255,0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0,198,255,0.03) 1px, transparent 1px);
+  background-size: 60px 60px;
+}
+.hero-scan {
+  position: absolute;
+  left: 0; right: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--cyan), transparent);
+  animation: scan 4s ease-in-out infinite;
+  opacity: 0.4;
+}
+@keyframes scan { 0%,100% { top: 20%; opacity: 0; } 50% { top: 80%; opacity: 0.4; } }
+
+/* hero left */
+.hero-left { position: relative; z-index: 1; }
+.hero-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--ff-mono);
+  font-size: 10px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--cyan);
+  margin-bottom: 32px;
+  opacity: 0; animation: up .7s ease .1s forwards;
+}
+.hero-tag::before {
+  content: '';
+  width: 36px; height: 1px;
+  background: var(--cyan);
+}
+.hero-tag::after {
+  content: '●';
+  font-size: 6px;
+  animation: blink 1.2s ease-in-out infinite;
+}
+@keyframes blink { 0%,100%{opacity:1} 50%{opacity:0.2} }
+
+.hero-title {
+  font-family: var(--ff-head);
+  font-size: clamp(52px, 5.5vw, 80px);
+  line-height: 1.05;
+  letter-spacing: -0.01em;
+  margin-bottom: 12px;
+  opacity: 0; animation: up .7s ease .2s forwards;
+}
+.hero-title em {
+  font-style: italic;
+  color: var(--cyan);
+}
+.hero-sub {
+  font-family: var(--ff-mono);
+  font-size: clamp(14px, 1.5vw, 18px);
+  letter-spacing: 0.15em;
+  color: rgba(255,255,255,0.72);
+  text-transform: uppercase;
+  margin-bottom: 36px;
+  opacity: 0; animation: up .7s ease .28s forwards;
+}
+.hero-desc {
+  font-size: 14px;
+  font-weight: 300;
+  line-height: 1.9;
+  color: var(--gray);
+  max-width: 420px;
+  margin-bottom: 28px;
+  opacity: 0; animation: up .7s ease .36s forwards;
+}
+.reseller {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 18px 10px 12px;
+  border: 1px solid rgba(0,198,255,0.35);
+  background: linear-gradient(90deg, rgba(0,198,255,0.14), rgba(0,198,255,0.02));
+  margin-bottom: 20px;
+  opacity: 0; animation: up .7s ease .4s forwards;
+}
+.reseller-mark {
+  width: 26px; height: 26px;
+  border-radius: 50%;
+  background: var(--cyan);
+  color: var(--bg);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 13px; font-weight: 700;
+  flex-shrink: 0;
+}
+.reseller-t { font-size: 13px; font-weight: 500; line-height: 1.35; }
+.reseller-t small {
+  display: block;
+  font-family: var(--ff-mono);
+  font-size: 9px;
+  letter-spacing: 0.18em;
+  color: var(--cyan);
+}
+.reseller-note {
+  margin-top: 16px;
+  font-size: 13px;
+  line-height: 1.7;
+  color: var(--cyan);
+}
+.reseller-note::before { content: '✓ '; font-weight: 700; }
+.hero-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 40px;
+  opacity: 0; animation: up .7s ease .44s forwards;
+}
+.hbadge {
+  font-family: var(--ff-mono);
+  font-size: 10px;
+  letter-spacing: 0.08em;
+  color: rgba(255,255,255,0.72);
+  padding: 5px 14px;
+  border: 1px solid rgba(255,255,255,0.1);
+  background: rgba(255,255,255,0.03);
+}
+.hero-cta {
+  display: flex; gap: 14px; flex-wrap: wrap;
+  opacity: 0; animation: up .7s ease .52s forwards;
+}
+.hero-note {
+  margin-top: 16px; font-size: 13px; color: var(--gray); line-height: 1.7; max-width: 520px;
+  opacity: 0; animation: up .7s ease .6s forwards;
+}
+section[id] { scroll-margin-top: 72px; }
+.mbar { display: none; }
+.btn-primary {
+  font-family: var(--ff-mono);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--bg);
+  background: var(--cyan);
+  padding: 14px 30px;
+  border: none;
+  cursor: pointer;
+  text-decoration: none;
+  clip-path: polygon(0 0,calc(100% - 12px) 0,100% 12px,100% 100%,12px 100%,0 calc(100% - 12px));
+  transition: background .2s, transform .15s;
+  display: inline-block;
+}
+.btn-primary:hover { background: var(--cyan2); transform: translateY(-2px); }
+.btn-ghost {
+  font-family: var(--ff-mono);
+  font-size: 12px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--gray);
+  background: transparent;
+  padding: 14px 30px;
+  border: 1px solid rgba(255,255,255,0.15);
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-block;
+  transition: border-color .2s, color .2s, transform .15s;
+}
+.btn-ghost:hover { border-color: var(--cyan); color: var(--cyan); transform: translateY(-2px); }
+
+/* hero right — 이미지 */
+.hero-right {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0; animation: fadeIn .9s ease .5s forwards;
+}
+.hero-img-wrap {
+  position: relative;
+  width: 100%;
+  max-width: 580px;
+  padding: 56px 0 40px;
+}
+/* 제품 뒤 은은한 빛 */
+.hero-img-wrap::before {
+  content: '';
+  position: absolute;
+  left: 4%; right: 4%; top: 6%; bottom: 10%;
+  background: radial-gradient(ellipse at 55% 50%, rgba(0,198,255,0.28) 0%, rgba(26,94,184,0.18) 40%, transparent 70%);
+  filter: blur(20px);
+  z-index: -1;
+}
+.hero-img-wrap::after {
+  content: 'SymplyPRO LTO';
+  position: absolute;
+  bottom: 0; right: 0;
+  font-family: var(--ff-mono);
+  font-size: 10px;
+  letter-spacing: 0.15em;
+  color: var(--cyan);
+  opacity: 0.6;
+}
+.hero-img-wrap img {
+  position: relative;
+  width: 100%;
+  height: auto;
+  display: block;
+  filter: drop-shadow(0 28px 24px rgba(0,0,0,0.55)) brightness(1.08) contrast(1.05);
+}
+/* 바닥 그림자 */
+.hero-img-floor {
+  position: absolute;
+  left: 8%; right: 8%; bottom: 26px;
+  height: 36px;
+  background: radial-gradient(ellipse at center, rgba(0,198,255,0.22) 0%, rgba(0,0,0,0) 70%);
+  filter: blur(6px);
+}
+.hero-img-tag {
+  position: absolute;
+  top: 0; left: 0;
+  background: var(--bg2);
+  border: 1px solid var(--border);
+  padding: 10px 16px;
+  font-family: var(--ff-mono);
+  font-size: 10px;
+  letter-spacing: 0.12em;
+  color: var(--cyan);
+}
+
+/* stats bottom */
+.hero-stats {
+  position: relative;
+  z-index: 1;
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  border-top: 1px solid var(--border);
+  margin-top: 60px;
+  opacity: 0; animation: up .7s ease .8s forwards;
+}
+.hstat {
+  padding: 28px 32px;
+  border-right: 1px solid var(--border);
+}
+.hstat:last-child { border-right: none; }
+.hstat-n {
+  font-family: var(--ff-mono);
+  font-size: 32px;
+  font-weight: 700;
+  color: var(--cyan);
+  line-height: 1;
+  margin-bottom: 6px;
+}
+.hstat-l {
+  font-size: 11px;
+  font-weight: 400;
+  letter-spacing: 0.1em;
+  color: rgba(255,255,255,0.72);
+  text-transform: uppercase;
+}
+
+/* ═══════════════════════════════
+   SECTION COMMON
+═══════════════════════════════ */
+section { position: relative; overflow: hidden; }
+.sec-label {
+  font-family: var(--ff-mono);
+  font-size: 10px;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--cyan);
+  margin-bottom: 16px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.sec-label::before { content: '//'; opacity: 0.5; }
+.sec-title {
+  font-family: var(--ff-head);
+  font-size: clamp(36px, 4vw, 56px);
+  line-height: 1.1;
+  margin-bottom: 20px;
+}
+.sec-title em { font-style: italic; color: var(--cyan); }
+.sec-desc {
+  font-size: 14px;
+  font-weight: 300;
+  line-height: 1.9;
+  color: var(--gray);
+  max-width: 560px;
+}
+
+/* ═══════════════════════════════
+   ABOUT / About
+═══════════════════════════════ */
+.about {
+  background: var(--bg2);
+  padding: 120px 60px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: center;
+}
+.about-right { display: flex; flex-direction: column; gap: 24px; }
+.about-card {
+  background: var(--bg3);
+  border: 1px solid var(--border);
+  padding: 24px 28px;
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+  transition: border-color .2s, transform .2s;
+}
+.about-card:hover { border-color: var(--cyan); transform: translateX(4px); }
+.about-icon {
+  width: 40px; height: 40px;
+  flex-shrink: 0;
+  background: rgba(0,198,255,0.1);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 18px;
+}
+.about-card-title {
+  font-family: var(--ff-mono);
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  color: var(--cyan);
+  margin-bottom: 6px;
+}
+.about-card-desc {
+  font-size: 13px;
+  font-weight: 300;
+  line-height: 1.7;
+  color: var(--gray);
+}
+
+/* ═══════════════════════════════
+   PRODUCTS
+═══════════════════════════════ */
+.products {
+  padding: 120px 60px;
+  background: var(--bg);
+}
+.products-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  margin-bottom: 60px;
+}
+.prod-num {
+  font-family: var(--ff-mono);
+  font-size: 10px;
+  letter-spacing: 0.2em;
+  color: rgba(255,255,255,0.72);
+}
+.prod-tag {
+  font-family: var(--ff-mono);
+  font-size: 9px;
+  letter-spacing: 0.08em;
+  color: var(--cyan);
+  padding: 3px 10px;
+  border: 1px solid rgba(0,198,255,0.25);
+  background: rgba(0,198,255,0.05);
+}
+
+/* ═══════════════════════════════
+   TAPE LIBRARY
+═══════════════════════════════ */
+.library {
+  padding: 120px 60px;
+  background: var(--bg2);
+}
+.lib-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2px;
+}
+.lib-card, .lib-feature {
+  background: var(--bg3);
+  border: 1px solid var(--border);
+  transition: border-color .25s;
+}
+.lib-card:hover, .lib-feature:hover { border-color: var(--cyan); }
+.lib-card {
+  padding: 32px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.lib-img {
+  height: 130px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(ellipse at 50% 60%, rgba(150,190,255,0.16) 0%, transparent 70%);
+  margin-bottom: 8px;
+}
+.lib-img img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  filter: drop-shadow(0 10px 18px rgba(0,0,0,0.55));
+}
+.lib-name {
+  font-family: var(--ff-head);
+  font-size: 26px;
+  line-height: 1.1;
+}
+.lib-desc {
+  font-size: 12.5px;
+  font-weight: 300;
+  line-height: 1.8;
+  color: var(--gray);
+}
+.lib-card .lib-desc { min-height: 68px; }
+.lib-spec {
+  margin-top: 4px;
+  border-top: 1px solid var(--border);
+  padding-top: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.lib-spec div { display: grid; grid-template-columns: 64px 1fr; gap: 10px; }
+.lib-spec dt {
+  font-family: var(--ff-mono);
+  font-size: 10px;
+  letter-spacing: 0.06em;
+  color: var(--cyan);
+  padding-top: 2px;
+}
+.lib-spec dd { font-size: 12px; line-height: 1.6; color: rgba(255,255,255,0.78); }
+.lib-feature {
+  margin-top: 2px;
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 56px;
+  align-items: center;
+  padding: 44px 56px;
+}
+.lib-feature .lib-img { height: 380px; margin: 0; }
+.lib-feature .lib-name { font-size: 34px; margin: 6px 0 10px; }
+.lib-feature .lib-desc { max-width: 520px; margin-bottom: 24px; }
+.lib-feature .lib-spec { display: grid; grid-template-columns: 1fr 1fr; gap: 12px 40px; }
+.lib-common { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 32px; }
+.lib-note {
+  margin-top: 20px;
+  font-family: var(--ff-mono);
+  font-size: 11px;
+  letter-spacing: 0.04em;
+  line-height: 1.8;
+  color: rgba(255,255,255,0.72);
+}
+@media (max-width: 900px) {
+  .library { padding: 80px 28px; }
+  .lib-grid { grid-template-columns: 1fr 1fr; }
+  .lib-feature { grid-template-columns: 1fr; gap: 24px; padding: 32px 24px; }
+  .lib-feature .lib-img { height: 280px; }
+  .lib-feature .lib-spec { grid-template-columns: 1fr; }
+}
+@media (max-width: 560px) {
+  .lib-grid { grid-template-columns: 1fr; }
+}
+
+.prod-group-h {
+  display: flex;
+  align-items: baseline;
+  gap: 14px;
+  margin: 0 0 20px;
+  font-size: 15px;
+  font-weight: 500;
+}
+.prod-group-h span {
+  font-family: var(--ff-mono);
+  font-size: 10px;
+  letter-spacing: 0.2em;
+  color: var(--cyan);
+}
+.prod-group + .prod-group { margin-top: 56px; }
+.products .lib-card .lib-desc { min-height: 92px; }
+.lib-grid.two { grid-template-columns: repeat(2, 1fr); }
+.lib-grid.two .lib-desc { min-height: 46px; }
+.spec-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  margin-top: 56px;
+}
+.spec-row.two { grid-template-columns: repeat(2, 1fr); margin-top: 0; border-top: none; }
+.spec-cell { padding: 24px 28px 24px 0; }
+.spec-cell + .spec-cell { padding-left: 28px; border-left: 1px solid var(--border); }
+.spec-cell-t {
+  font-family: var(--ff-mono);
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--cyan);
+  margin-bottom: 8px;
+}
+.spec-cell-d { font-size: 12.5px; font-weight: 300; line-height: 1.8; color: var(--gray); }
+.spec-cell-d b { color: var(--white); font-weight: 500; }
+@media (max-width: 900px) {
+  .spec-row, .spec-row.two { grid-template-columns: 1fr; }
+  .spec-cell + .spec-cell { padding-left: 0; border-left: none; border-top: 1px solid var(--border); }
+}
+@media (max-width: 560px) {
+  .lib-grid.two { grid-template-columns: 1fr; }
+}
+
+/* ═══════════════════════════════
+   SOLUTION (LTO technology 설명)
+═══════════════════════════════ */
+.solution {
+  background: var(--bg);
+  padding: 120px 60px;
+}
+.solution-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: center;
+  margin-top: 60px;
+}
+.solution-img {
+  position: relative;
+}
+.solution-img img {
+  width: 100%;
+  display: block;
+  filter: brightness(0.85) contrast(1.1) saturate(0.9);
+  clip-path: polygon(0 0,calc(100% - 16px) 0,100% 16px,100% 100%,16px 100%,0 calc(100% - 16px));
+}
+.solution-img::after {
+  content: '';
+  position: absolute;
+  inset: -1px;
+  background: linear-gradient(135deg, var(--cyan) 0%, transparent 40%);
+  clip-path: polygon(0 0,calc(100% - 16px) 0,100% 16px,100% 100%,16px 100%,0 calc(100% - 16px));
+  z-index: -1;
+}
+.solution-points { display: flex; flex-direction: column; gap: 24px; }
+.sol-point {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+  padding: 20px;
+  border: 1px solid transparent;
+  transition: border-color .2s;
+}
+.sol-point:hover { border-color: var(--border); }
+.sol-num {
+  font-family: var(--ff-mono);
+  font-size: 10px;
+  color: var(--cyan);
+  opacity: 0.6;
+  flex-shrink: 0;
+  padding-top: 3px;
+}
+.sol-title {
+  font-family: var(--ff-mono);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: var(--white);
+  margin-bottom: 6px;
+}
+.sol-desc {
+  font-size: 13px;
+  font-weight: 300;
+  line-height: 1.75;
+  color: var(--gray);
+}
+
+/* ═══════════════════════════════
+   SOFTWARE
+═══════════════════════════════ */
+.software {
+  padding: 120px 60px;
+  background: var(--bg2);
+}
+.mam-head {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 64px;
+  align-items: center;
+  margin-top: 60px;
+}
+.mam-block + .mam-block {
+  margin-top: 96px;
+  padding-top: 96px;
+  border-top: 1px solid var(--border);
+}
+.mam-head.rev .mam-img { order: 2; }
+.mam-block + .mam-block .mam-head { margin-top: 0; }
+.mam-img { position: relative; }
+.mam-img img {
+  width: 100%;
+  display: block;
+  clip-path: polygon(0 0,calc(100% - 16px) 0,100% 16px,100% 100%,16px 100%,0 calc(100% - 16px));
+  filter: brightness(0.92);
+}
+.mam-img::after {
+  content: '';
+  position: absolute;
+  inset: -1px;
+  background: linear-gradient(135deg, var(--cyan) 0%, transparent 40%);
+  clip-path: polygon(0 0,calc(100% - 16px) 0,100% 16px,100% 100%,16px 100%,0 calc(100% - 16px));
+  z-index: -1;
+}
+.mam-name {
+  font-family: var(--ff-head);
+  font-size: clamp(32px, 3.4vw, 44px);
+  line-height: 1.1;
+  margin: 8px 0 16px;
+}
+.mam-lead {
+  font-size: 14px;
+  font-weight: 300;
+  line-height: 1.9;
+  color: var(--gray);
+  margin-bottom: 28px;
+}
+.mam-keys {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 32px;
+}
+.mam-key { padding: 18px 16px 18px 0; }
+.mam-key + .mam-key { padding-left: 16px; border-left: 1px solid var(--border); }
+.mam-key-n {
+  font-family: var(--ff-mono);
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--cyan);
+  margin-bottom: 4px;
+}
+.mam-key-l { font-size: 11px; line-height: 1.6; color: rgba(255,255,255,0.72); }
+.mam-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2px;
+  margin-top: 64px;
+}
+.mam-feat {
+  background: var(--bg3);
+  border: 1px solid var(--border);
+  padding: 28px 26px;
+  transition: border-color .2s;
+}
+.mam-feat:hover { border-color: var(--cyan); }
+.mam-feat-n {
+  font-family: var(--ff-mono);
+  font-size: 10px;
+  color: var(--cyan);
+  opacity: 0.6;
+  margin-bottom: 10px;
+}
+.mam-feat-t {
+  font-family: var(--ff-mono);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  margin-bottom: 8px;
+}
+.mam-feat-d { font-size: 12.5px; font-weight: 300; line-height: 1.8; color: var(--gray); }
+.mam-uses {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-top: 32px;
+}
+.mam-uses-l {
+  font-family: var(--ff-mono);
+  font-size: 10px;
+  letter-spacing: 0.15em;
+  color: rgba(255,255,255,0.72);
+  margin-right: 8px;
+}
+
+/* ═══════════════════════════════
+   DELIVERY / 납품실적
+═══════════════════════════════ */
+.delivery {
+  background: var(--bg2);
+  padding: 120px 60px;
+}
+.delivery-grid {
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  gap: 2px;
+  margin-top: 60px;
+}
+.del-item {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 1;
+  background: var(--bg3);
+}
+.del-item img {
+  width: 100%; height: 100%;
+  object-fit: cover;
+  filter: brightness(0.6) saturate(0.5);
+  transition: filter .3s, transform .4s;
+}
+.del-item:hover img { filter: brightness(0.8) saturate(0.7); transform: scale(1.04); }
+.del-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(8,14,26,0.9) 0%, transparent 60%);
+  display: flex;
+  align-items: flex-end;
+  padding: 20px;
+}
+.del-label {
+  font-family: var(--ff-mono);
+  font-size: 10px;
+  letter-spacing: 0.1em;
+  color: rgba(255,255,255,0.85);
+}
+.del-feature { grid-column: span 2; grid-row: span 2; }
+.del-feature img { filter: brightness(0.75) saturate(0.85); }
+.del-feature:hover img { filter: brightness(0.9) saturate(0.95); }
+.del-feature .del-overlay { padding: 28px; }
+.del-tag {
+  display: inline-block;
+  font-family: var(--ff-mono);
+  font-size: 10px;
+  letter-spacing: 0.15em;
+  color: var(--bg);
+  background: var(--cyan);
+  padding: 3px 10px;
+  margin-bottom: 10px;
+}
+.del-title {
+  font-family: var(--ff-head);
+  font-size: clamp(22px, 2.4vw, 32px);
+  line-height: 1.2;
+  margin-bottom: 4px;
+}
+.del-feature .del-label { color: rgba(255,255,255,0.8); font-size: 11px; }
+.delivery-note {
+  margin-top: 24px;
+  font-family: var(--ff-mono);
+  font-size: 11px;
+  color: rgba(255,255,255,0.72);
+  letter-spacing: 0.08em;
+}
+
+/* ═══════════════════════════════
+   CONTACT
+═══════════════════════════════ */
+.contact {
+  padding: 120px 60px;
+  background: var(--bg);
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: start;
+}
+.contact-info { display: flex; flex-direction: column; gap: 32px; }
+.contact-form { display: flex; flex-direction: column; gap: 16px; }
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.form-row[hidden] { display: none; }
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.field label {
+  font-family: var(--ff-body);
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  color: rgba(255,255,255,0.85);
+}
+.field input, .field textarea, .field select {
+  background: var(--bg2);
+  border: 1px solid var(--border);
+  color: var(--white);
+  font-family: var(--ff-body);
+  font-size: 13px;
+  padding: 12px 16px;
+  outline: none;
+  transition: border-color .2s;
+  resize: none;
+}
+.field input:focus, .field textarea:focus, .field select:focus { border-color: var(--cyan); }
+.field select { appearance: none; -webkit-appearance: none; cursor: pointer;
+  background-image: linear-gradient(45deg, transparent 50%, var(--cyan) 50%), linear-gradient(135deg, var(--cyan) 50%, transparent 50%);
+  background-position: calc(100% - 20px) 50%, calc(100% - 15px) 50%; background-size: 5px 5px; background-repeat: no-repeat; padding-right: 40px; }
+.field select option { background: var(--bg2); color: var(--white); }
+.field input::placeholder, .field textarea::placeholder { color: rgba(255,255,255,0.55); opacity: 1; }
+.form-note { font-size: 12px; color: var(--gray); line-height: 1.7; }
+.field-hint { font-size: 12px; color: var(--cyan); line-height: 1.7; }
+.field-hint:empty { display: none; }
+.field[hidden] { display: none; }
+.form-sub { margin-top: 8px; padding-top: 16px; border-top: 1px solid var(--border); font-size: 12px; color: var(--cyan); line-height: 1.7; }
+.field textarea { min-height: 150px; }
+.field textarea { min-height: 120px; }
+.form-submit {
+  font-family: var(--ff-mono);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--bg);
+  background: var(--cyan);
+  border: none;
+  padding: 16px 36px;
+  cursor: pointer;
+  clip-path: polygon(0 0,calc(100% - 10px) 0,100% 10px,100% 100%,10px 100%,0 calc(100% - 10px));
+  transition: background .2s;
+  align-self: flex-start;
+}
+.form-submit:hover { background: var(--cyan2); }
+.form-submit:disabled { opacity: 0.6; cursor: wait; }
+.form-hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+.form-status { font-size: 13px; line-height: 1.7; min-height: 1.7em; }
+.form-status.ok { color: var(--cyan); }
+.form-status.err { color: #FF8A80; }
+
+/* ═══════════════════════════════
+   FOOTER
+═══════════════════════════════ */
+footer {
+  background: var(--bg2);
+  border-top: 1px solid var(--border);
+  padding: 48px 60px 32px;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 40px;
+  align-items: center;
+}
+.footer-left { display: flex; flex-direction: column; gap: 12px; }
+.footer-logo { display: flex; align-items: center; gap: 10px; }
+.footer-logo img { height: 28px; }
+.footer-logo-name {
+  font-family: var(--ff-mono);
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  color: rgba(255,255,255,0.85);
+}
+.footer-copy {
+  font-size: 11px;
+  color: rgba(255,255,255,0.72);
+  letter-spacing: 0.05em;
+}
+.footer-right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 12px;
+}
+.footer-links {
+  display: flex;
+  gap: 24px;
+  list-style: none;
+}
+.footer-links a {
+  font-family: var(--ff-mono);
+  font-size: 10px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.72);
+  text-decoration: none;
+  transition: color .2s;
+}
+.footer-links a:hover { color: var(--cyan); }
+
+/* ═══════════════════════════════
+   ANIMATIONS
+═══════════════════════════════ */
+/* ═══════════════════════════════
+   TAPEVAULT
+═══════════════════════════════ */
+.tapevault {
+  padding: 120px 60px;
+  background: var(--bg);
+}
+.tv-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 40px;
+  margin-bottom: 60px;
+}
+.tv-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2px;
+  margin-bottom: 60px;
+}
+.tv-feature {
+  background: var(--bg2);
+  border: 1px solid var(--border);
+  padding: 32px 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  transition: border-color .2s, background .2s;
+}
+.tv-feature:hover { border-color: var(--cyan); background: var(--bg3); }
+.tv-icon { font-size: 28px; }
+.tv-feat-title {
+  font-family: var(--ff-mono);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: var(--cyan);
+}
+.tv-feat-desc {
+  font-size: 13px;
+  font-weight: 300;
+  line-height: 1.75;
+  color: var(--gray);
+}
+.tv-pricing {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+.tv-plan {
+  background: var(--bg2);
+  border: 1px solid var(--border);
+  padding: 36px 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  position: relative;
+  transition: border-color .2s;
+}
+.tv-plan:hover { border-color: var(--cyan); }
+.tv-plan-featured {
+  border-color: var(--cyan);
+  background: var(--bg3);
+}
+.tv-plan-badge {
+  position: absolute;
+  top: -12px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--cyan);
+  color: var(--bg);
+  font-family: var(--ff-mono);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  padding: 4px 16px;
+}
+.tv-plan-name {
+  font-family: var(--ff-head);
+  font-size: 22px;
+  color: var(--white);
+}
+.tv-plan-price {
+  font-family: var(--ff-mono);
+  font-size: 40px;
+  font-weight: 700;
+  color: var(--cyan);
+  line-height: 1;
+}
+.tv-plan-price span {
+  font-size: 14px;
+  color: var(--gray);
+  font-weight: 400;
+}
+.tv-plan-desc {
+  font-size: 13px;
+  font-weight: 300;
+  line-height: 2;
+  color: var(--gray);
+  flex: 1;
+}
+.tv-screenshot {
+  position: relative;
+  margin-bottom: 60px;
+}
+.tv-screenshot img {
+  width: 100%;
+  display: block;
+  border: 1px solid var(--border);
+  filter: brightness(0.95) contrast(1.05);
+}
+.tv-screenshot-tag {
+  position: absolute;
+  top: 16px; left: 16px;
+  background: var(--bg2);
+  border: 1px solid var(--border);
+  padding: 8px 16px;
+  font-family: var(--ff-mono);
+  font-size: 10px;
+  letter-spacing: 0.15em;
+  color: var(--cyan);
+}
+@media (max-width: 900px) {
+  .tapevault { padding: 80px 28px; }
+  .tv-header { flex-direction: column; align-items: flex-start; }
+  .tv-grid { grid-template-columns: 1fr; }
+  .tv-pricing { grid-template-columns: 1fr; }
+}
+
+@keyframes up {
+  from { opacity:0; transform:translateY(20px); }
+  to   { opacity:1; transform:none; }
+}
+@keyframes fadeIn {
+  from { opacity:0; }
+  to   { opacity:1; }
+}
+
+/* scroll reveal */
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity .7s ease, transform .7s ease;
+}
+.reveal.visible {
+  opacity: 1;
+  transform: none;
+}
+
+/* ═══════════════════════════════
+   RESPONSIVE
+═══════════════════════════════ */
+@media (max-width: 900px) {
+  
+  .hero { grid-template-columns: 1fr; padding: 100px 28px 60px; }
+  .hero-right { display: none; }
+  .hero-stats { grid-template-columns: repeat(2,1fr); }
+  .about, .solution-grid, .contact { grid-template-columns: 1fr; gap: 48px; padding: 80px 28px; }
+  .products { padding: 80px 28px; }
+  .products-header { flex-direction: column; align-items: flex-start; gap: 24px; }
+  .delivery-grid { grid-template-columns: repeat(2,1fr); }
+  .software { padding: 80px 28px; }
+  .mam-head { grid-template-columns: 1fr; gap: 36px; margin-top: 40px; }
+  .mam-head.rev .mam-img { order: 0; }
+  .mam-block + .mam-block { margin-top: 64px; padding-top: 64px; }
+  .mam-grid { grid-template-columns: 1fr; margin-top: 40px; }
+  .mam-keys { grid-template-columns: 1fr; }
+  .mam-key + .mam-key { padding-left: 0; border-left: none; border-top: 1px solid var(--border); }
+  footer { grid-template-columns: 1fr; padding: 40px 28px; gap: 24px; }
+  .footer-right { align-items: flex-start; }
+  .footer-links { flex-wrap: wrap; gap: 12px 20px; }
+  .delivery { padding: 80px 28px; }
+  .hstat { padding: 20px 16px; }
+  .form-row { grid-template-columns: 1fr; }
+  .field input, .field textarea { min-width: 0; width: 100%; }
+}
+
+/* ═══════════════════════════════
+   NAV
+═══════════════════════════════ */
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 60px;
+  height: 68px;
+  background: rgba(8,14,26,0.92);
+  backdrop-filter: blur(20px);
+  border-bottom: 1px solid var(--border);
+}
+.nav-logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+}
+.nav-logo img { height: 32px; }
+.nav-logo-text {
+  font-family: var(--ff-mono);
+  font-size: 13px;
+  letter-spacing: 0.08em;
+  color: var(--white);
+  line-height: 1.3;
+}
+.nav-logo-text small {
+  display: block;
+  font-size: 10px;
+  color: var(--cyan);
+  letter-spacing: 0.15em;
+}
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  list-style: none;
+}
+.nav-links a {
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--gray);
+  text-decoration: none;
+  transition: color .2s;
+}
+.nav-links a:hover { color: var(--cyan); }
+.nav-cta {
+  font-family: var(--ff-mono);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: var(--bg) !important;
+  background: var(--cyan);
+  padding: 8px 18px !important;
+  transition: background .2s !important;
+}
+.nav-cta:hover { background: var(--cyan2) !important; }
+.nav-links a.nav-lang {
+  font-family: var(--ff-mono); font-size: 11px; letter-spacing: 0.08em; text-transform: none;
+  color: var(--white); border: 1px solid var(--border); padding: 7px 10px;
+}
+.nav-links a.nav-lang:hover { border-color: var(--cyan); color: var(--cyan); }
+.nav-links a, .nav-logo-text { white-space: nowrap; }
+@media (max-width: 1240px) { nav { padding: 0 32px; } .nav-links { gap: 18px; } .nav-links a { letter-spacing: 0.06em; } }
+@media (max-width: 900px) {
+  nav { padding: 0 24px; }
+  .nav-links { gap: 16px; }
+  .nav-links li:not(:last-child) { display: none; }
+  .nav-links li.nav-lang-li { display: block; }
+  body { padding-bottom: calc(60px + env(safe-area-inset-bottom)); }
+  .mbar {
+    display: grid; grid-template-columns: 1fr 1fr; position: fixed; left: 0; right: 0; bottom: 0; z-index: 150;
+    padding-bottom: env(safe-area-inset-bottom); background: rgba(8,14,26,0.96); border-top: 1px solid var(--border);
+    transition: transform .25s;
+  }
+  .mbar.hide { transform: translateY(110%); }
+  .mbar a {
+    display: flex; align-items: center; justify-content: center; height: 60px; text-decoration: none;
+    font-size: 15px; font-weight: 700; letter-spacing: 0.02em;
+  }
+  .mbar-call { color: var(--white); }
+  .mbar-ask { color: var(--bg); background: var(--cyan); }
+}
+
+/* ═══════════════════════════════
+   휴대폰: 바로가기 · 옆으로 넘기기 · 접기
+═══════════════════════════════ */
+.jump, .swipe-bar { display: none; }
+@media (max-width: 900px) {
+  .jump {
+    display: flex; position: sticky; top: 68px; z-index: 99; height: 46px; padding: 0 12px;
+    overflow-x: auto; scrollbar-width: none; background: rgba(8,14,26,0.96); border-bottom: 1px solid var(--border);
+  }
+  .jump::-webkit-scrollbar { display: none; }
+  .jump a {
+    flex: 1 0 auto; display: flex; align-items: center; justify-content: center; padding: 0 9px;
+    font-size: 13px; font-weight: 500; color: var(--gray); text-decoration: none; white-space: nowrap;
+    border-bottom: 2px solid transparent;
+  }
+  .jump a.on { color: var(--cyan); border-bottom-color: var(--cyan); }
+  section[id] { scroll-margin-top: 113px; }
+
+  .about, .delivery, .products, .library, .solution, .software, .tapevault, .contact { padding-top: 60px; padding-bottom: 60px; }
+  .delivery-grid { margin-top: 32px; }
+  .products-header, .tv-header, .tv-screenshot { margin-bottom: 32px; }
+  .solution-grid { padding: 0; margin-top: 32px; gap: 28px; }
+  .solution-points { gap: 0; }
+  .mam-keys { grid-template-columns: repeat(3, 1fr); }
+  .mam-key { padding: 14px 8px 14px 0; }
+  .mam-key + .mam-key { padding-left: 10px; border-top: none; border-left: 1px solid var(--border); }
+  .mam-grid { margin-top: 28px; }
+  .mam-block + .mam-block { margin-top: 48px; padding-top: 48px; }
+  .spec-row { margin-top: 36px; }
+  .spec-cell { padding: 16px 0; }
+  .prod-group + .prod-group { margin-top: 36px; }
+  .lib-feature .lib-img { height: 200px; }
+  .lib-feature { margin-top: 24px; }
+  .solution { padding-left: 28px; padding-right: 28px; }
+
+  .js .lib-grid, .js .lib-grid.two {
+    display: flex; gap: 10px; margin: 0 -28px; padding: 0 28px; overflow-x: auto;
+    scroll-snap-type: x mandatory; scroll-padding: 0 28px; scrollbar-width: none;
+  }
+  .js .lib-grid::-webkit-scrollbar { display: none; }
+  .js .lib-grid .lib-card { flex: 0 0 min(84%, 320px); scroll-snap-align: start; padding: 24px 20px; }
+  .js .lib-grid .lib-card .lib-desc { min-height: 0; }
+  .js .lib-grid .lib-spec { margin-top: auto; }
+  .swipe-bar { display: flex; align-items: center; gap: 7px; margin-top: 14px; font-size: 12px; color: var(--gray); }
+  .swipe-bar i { width: 7px; height: 7px; border-radius: 50%; background: rgba(255,255,255,0.28); transition: background .2s; }
+  .swipe-bar i.on { background: var(--cyan); }
+  .swipe-bar span { margin-left: auto; }
+
+  .js .fold { display: block; padding: 0; background: none; border: none; border-bottom: 1px solid var(--border); }
+  .js .fold .fold-t {
+    display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 52px; margin: 0;
+    font-size: 14px; color: var(--white); cursor: pointer;
+  }
+  .js .fold .fold-t::after { content: '+'; font-size: 20px; font-weight: 400; color: var(--cyan); }
+  .js .fold.open .fold-t::after { content: '−'; }
+  .js .fold .fold-d { display: none; padding-bottom: 18px; font-size: 13.5px; }
+  .js .fold.open .fold-d { display: block; }
+  .js .fold .mam-feat-n, .js .fold .sol-num, .js .fold .tv-icon { display: none; }
+}
+
+</style>
+</head>
+<body>
+<!-- NAV -->
+<nav>
+  <a href="#" class="nav-logo" target="_top">
+    <img src="../logo.png" alt="Veteran IT logo">
+    <span class="nav-logo-text">
+      VETERAN IT
+      <small>SEOUL · KOREA</small>
+    </span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#delivery">Projects</a></li>
+    <li><a href="#products">Products</a></li>
+    <li><a href="#library">Libraries</a></li>
+    <li><a href="#solution">Why LTO</a></li>
+    <li><a href="#tapevault">TapeVault</a></li>
+    <li class="nav-lang-li"><a href="/?lang=ko" class="nav-lang" data-lang="ko" hreflang="ko" lang="ko" aria-label="Korean">한국어</a></li>
+    <li><a href="#contact" class="nav-cta">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- 휴대폰: Jump to section -->
+<div class="jump" id="jump" role="navigation" aria-label="Jump to section">
+  <a href="#delivery">Projects</a>
+  <a href="#products">Drives</a>
+  <a href="#library">Libraries</a>
+  <a href="#software">Metus</a>
+  <a href="#tapevault">TapeVault</a>
+</div>
+
+
+
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-grid"></div>
+  <div class="hero-scan"></div>
+  <div class="hero-glow hg1"></div>
+  <div class="hero-glow hg2"></div>
+
+  <div class="hero-left">
+    <span class="hero-tag">Data protection specialists</span>
+    <h1 class="hero-title">We protect<br><em>your data.</em></h1>
+    <p class="hero-sub">LTO Tape Solution</p>
+    <p class="hero-desc">
+      Data backup specialists for broadcast, healthcare, defense and education.
+      From SymplyPRO LTO drives to tape libraries,
+      we build offline archives that ransomware can’t reach.
+    </p>
+    <div class="reseller">
+      <span class="reseller-mark" aria-hidden="true">✓</span>
+      <span class="reseller-t">Symply · Metus reseller<small>AUTHORIZED RESELLER</small></span>
+    </div>
+    <div class="hero-badges">
+      <span class="hbadge">LTO-7 / 8 / 9 / 10</span>
+      <span class="hbadge">Thunderbolt · SAS · Ethernet</span>
+      <span class="hbadge">AES-256 encryption</span>
+      <span class="hbadge">WORM media</span>
+    </div>
+    <div class="hero-cta">
+      <a href="#contact" class="btn-primary">Request a quote</a>
+      <a href="tel:+82-10-3332-7346" class="btn-ghost" data-track="contact_tel_hero">☎ +82 10-3332-7346</a>
+      <a href="#products" class="btn-ghost">View products →</a>
+    </div>
+    <p class="hero-note">Consultation and quotes are free. Prices change often with exchange rates and stock, so contact us for a current quote.</p>
+  </div>
+
+  <div class="hero-right">
+    <div class="hero-img-wrap">
+      <span class="hero-img-tag">// LTO DRIVE SYSTEM</span>
+      <span class="hero-img-floor" aria-hidden="true"></span>
+      <img src="../img/products/symplypro-thunderbolt.webp" width="1069" height="474" fetchpriority="high"
+           alt="SymplyPRO LTO drive">
+    </div>
+  </div>
+
+  <div class="hero-stats">
+    <div class="hstat">
+      <div class="hstat-n">LTO-10</div>
+      <div class="hstat-l">Latest LTO generation</div>
+    </div>
+    <div class="hstat">
+      <div class="hstat-n">30TB</div>
+      <div class="hstat-l">Native capacity per LTO-10 tape</div>
+    </div>
+    <div class="hstat">
+      <div class="hstat-n">3-2-1</div>
+      <div class="hstat-l">Backup strategy</div>
+    </div>
+    <div class="hstat">
+      <div class="hstat-n">30 yrs</div>
+      <div class="hstat-l">Tape archive life</div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about reveal" id="about">
+  <div class="about-left">
+    <p class="sec-label">About</p>
+    <h2 class="sec-title">Work with<br><em>experts</em></h2>
+    <p class="sec-desc">
+      Veteran IT Co., Ltd. provides a wide range of systems, from broadcast equipment and CMS to data backup. Our solutions are used across broadcasting, healthcare, defense and education, and we keep pace with the latest technology.
+    </p>
+  </div>
+  <div class="about-right">
+    <div class="about-card">
+      <div class="about-icon">📡</div>
+      <div>
+        <div class="about-card-title">Broadcast · Media</div>
+        <div class="about-card-desc">Archive large volumes of broadcast video safely and efficiently.</div>
+      </div>
+    </div>
+    <div class="about-card">
+      <div class="about-icon">🏥</div>
+      <div>
+        <div class="about-card-title">Healthcare · Research</div>
+        <div class="about-card-desc">Securely keep medical imaging and research data that must be retained for the long term.</div>
+      </div>
+    </div>
+    <div class="about-card">
+      <div class="about-icon">🛡️</div>
+      <div>
+        <div class="about-card-title">Defense · Public sector</div>
+        <div class="about-card-desc">Offline backup for security-sensitive defense and public-sector data.</div>
+      </div>
+    </div>
+    <div class="about-card">
+      <div class="about-icon">🎓</div>
+      <div>
+        <div class="about-card-title">Education · Institutions</div>
+        <div class="about-card-desc">Cost-effective long-term preservation of digital assets for schools and institutions.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DELIVERY -->
+<section class="delivery reveal" id="delivery">
+  <p class="sec-label">Projects</p>
+  <h2 class="sec-title">Proven<br><em>in the field</em></h2>
+  <div class="delivery-grid">
+    <div class="del-item del-feature">
+      <img src="../img/delivery/edutv-2026.jpg" alt="EDU-TV installation — SymplyPRO LTO drive and TapeVault archive system">
+      <div class="del-overlay">
+        <div>
+          <span class="del-tag">NEW · 2026</span>
+          <div class="del-title">EDU-TV</div>
+          <span class="del-label">SymplyPRO LTO drive + TapeVault archive</span>
+        </div>
+      </div>
+    </div>
+    <div class="del-item del-feature">
+      <img src="../img/delivery/muhyeongwon-2026.jpg" alt="Korea Intangible Heritage Center installation — SymplyPRO LTO drive and TapeVault archive system">
+      <div class="del-overlay">
+        <div>
+          <span class="del-tag">NEW · 2026</span>
+          <div class="del-title">Korea Intangible Heritage Center</div>
+          <span class="del-label">SymplyPRO LTO drive + TapeVault archive</span>
+        </div>
+      </div>
+    </div>
+    <div class="del-item">
+      <img src="../img/delivery/case-01.jpg" alt="Installation 1">
+      <div class="del-overlay"><span class="del-label">Installation 01</span></div>
+    </div>
+    <div class="del-item">
+      <img src="../img/delivery/case-02.jpg" alt="Installation 2">
+      <div class="del-overlay"><span class="del-label">Installation 02</span></div>
+    </div>
+    <div class="del-item">
+      <img src="../img/delivery/case-03.jpg" alt="Installation 3">
+      <div class="del-overlay"><span class="del-label">Installation 03</span></div>
+    </div>
+    <div class="del-item">
+      <img src="../img/delivery/case-04.jpg" alt="Installation 4">
+      <div class="del-overlay"><span class="del-label">Installation 04</span></div>
+    </div>
+  </div>
+  <p class="delivery-note">※ Some customers are not named because of their security policies. Contact us if you need references.</p>
+</section>
+
+<!-- PRODUCTS -->
+<section class="products reveal" id="products">
+  <div class="products-header">
+    <div>
+      <p class="sec-label">Product lineup</p>
+      <h2 class="sec-title">SymplyPRO<br><em>LTO Series</em></h2>
+      <p class="sec-desc">From the desk in your edit suite to the server rack. LTO-7 through LTO-10 — choose by connection type and number of drives.</p>
+      <p class="reseller-note">Veteran IT is an authorized Symply reseller. We supply genuine products and advise on configuration ourselves.</p>
+    </div>
+    <a href="#contact" class="btn-ghost">Ask about products →</a>
+  </div>
+
+  <div class="prod-group">
+    <div class="prod-group-h"><span>DESKTOP</span>Desktop drives</div>
+    <div class="lib-grid">
+    <div class="lib-card">
+      <div class="lib-img"><img src="../img/products/pro-desktop.webp" alt="SymplyPRO desktop LTO drive" loading="lazy"></div>
+      <div class="prod-num">DESKTOP · HALF-HEIGHT</div>
+      <div class="lib-name">PRO</div>
+      <p class="lib-desc">The standard desktop model: one half-height drive in a compact all-metal enclosure.</p>
+      <dl class="lib-spec">
+        <div><dt>Drives</dt><dd>1 half-height</dd></div>
+        <div><dt>LTO</dt><dd>LTO-7 · 8 · 9</dd></div>
+        <div><dt>Interface</dt><dd>Thunderbolt · SAS</dd></div>
+      </dl>
+    </div>
+    <div class="lib-card">
+      <div class="lib-img"><img src="../img/products/pro-xth.webp" alt="SymplyPRO XTH dual-drive desktop LTO" loading="lazy"></div>
+      <div class="prod-num">DESKTOP · DUAL</div>
+      <div class="lib-name">PRO XTH</div>
+      <p class="lib-desc">Up to two half-height drives. A cable-free internal design makes swapping or adding drives easy.</p>
+      <dl class="lib-spec">
+        <div><dt>Drives</dt><dd>1–2 half-height</dd></div>
+        <div><dt>LTO</dt><dd>LTO-7 · 8 · 9</dd></div>
+        <div><dt>Interface</dt><dd>Thunderbolt · Ethernet · SAS</dd></div>
+      </dl>
+    </div>
+    <div class="lib-card">
+      <div class="lib-img"><img src="../img/products/pro-xtf.webp" alt="SymplyPRO XTF full-height desktop LTO-10 drive" loading="lazy"></div>
+      <div class="prod-num">DESKTOP · FULL-HEIGHT</div>
+      <div class="lib-name">PRO XTF</div>
+      <p class="lib-desc">A full-height drive up to LTO-10. Up to 40TB per tape at 400MB/s — the top desktop model.</p>
+      <dl class="lib-spec">
+        <div><dt>Drives</dt><dd>1 full-height</dd></div>
+        <div><dt>LTO</dt><dd>LTO-9 · 10</dd></div>
+        <div><dt>Interface</dt><dd>Thunderbolt · Ethernet · SAS</dd></div>
+      </dl>
+    </div>
+    <div class="lib-card">
+      <div class="lib-img"><img src="../img/products/pro-dit.webp" alt="SymplyPRO DIT Thunderbolt on-set LTO drive" loading="lazy"></div>
+      <div class="prod-num">DESKTOP · ON-SET</div>
+      <div class="lib-name">PRO DIT</div>
+      <p class="lib-desc">Built for on-set DIT work. Plug a 2.5" SSD or an Atomos caddy into the front dock and ingest, verify and write to tape with one unit.</p>
+      <dl class="lib-spec">
+        <div><dt>Drives</dt><dd>1–2 half-height<br>or 1 full-height</dd></div>
+        <div><dt>LTO</dt><dd>LTO-7 ~ 10</dd></div>
+        <div><dt>Interface</dt><dd>Thunderbolt</dd></div>
+      </dl>
+    </div>
+    </div>
+  </div>
+
+  <div class="prod-group">
+    <div class="prod-group-h"><span>RACKMOUNT</span>Rackmount drives</div>
+    <div class="lib-grid two">
+    <div class="lib-card">
+      <div class="lib-img"><img src="../img/products/rack-1u.webp" alt="SymplyPRO 1U rackmount LTO drive" loading="lazy"></div>
+      <div class="prod-num">RACKMOUNT · 1U</div>
+      <div class="lib-name">PRO 1U</div>
+      <p class="lib-desc">Up to two half-height drives in 1U. Mounts straight into a server-room rack (rack kit included).</p>
+      <dl class="lib-spec">
+        <div><dt>Drives</dt><dd>1–2 half-height</dd></div>
+        <div><dt>LTO</dt><dd>LTO-7 · 8 · 9</dd></div>
+        <div><dt>Interface</dt><dd>Thunderbolt · Ethernet · SAS</dd></div>
+      </dl>
+    </div>
+    <div class="lib-card">
+      <div class="lib-img"><img src="../img/products/rack-2u.webp" alt="SymplyPRO 2U rackmount LTO drive" loading="lazy"></div>
+      <div class="prod-num">RACKMOUNT · 2U</div>
+      <div class="lib-name">PRO 2U</div>
+      <p class="lib-desc">Up to two full-height drives in 2U. The Gen2 model supports LTO-10 for higher archive throughput.</p>
+      <dl class="lib-spec">
+        <div><dt>Drives</dt><dd>1–2 full-height</dd></div>
+        <div><dt>LTO</dt><dd>LTO-9 · 10 (Gen2)</dd></div>
+        <div><dt>Interface</dt><dd>Thunderbolt · Ethernet · SAS</dd></div>
+      </dl>
+    </div>
+    </div>
+  </div>
+
+  <div class="spec-row">
+    <div class="spec-cell">
+      <div class="spec-cell-t">Thunderbolt / USB4</div>
+      <div class="spec-cell-d">Two Thunderbolt 3 ports (compatible with TB4, TB5 and USB4) with daisy-chaining. A SAS port is included too, for PCs without Thunderbolt.</div>
+    </div>
+    <div class="spec-cell">
+      <div class="spec-cell-t">Ethernet</div>
+      <div class="spec-cell-d">Two 10GbE iSCSI ports. Share the drive over the network with several workstations and servers. (Desktop: XTH and XTF)</div>
+    </div>
+    <div class="spec-cell">
+      <div class="spec-cell-t">SAS</div>
+      <div class="spec-cell-d">Connects directly to a SAS card in a server or workstation over 12Gb SAS (SFF-8644).</div>
+    </div>
+  </div>
+  <div class="spec-row two">
+    <div class="spec-cell">
+      <div class="spec-cell-t">Half-height · LTO-9</div>
+      <div class="spec-cell-d"><b>18TB</b> per tape (45TB compressed) · up to <b>300MB/s</b></div>
+    </div>
+    <div class="spec-cell">
+      <div class="spec-cell-t">Full-height · LTO-10</div>
+      <div class="spec-cell-d"><b>30TB</b> per tape (75TB compressed), <b>40TB</b> on enterprise media · up to <b>400MB/s</b></div>
+    </div>
+  </div>
+  <div class="lib-common">
+    <span class="prod-tag">3-year advance replacement warranty</span>
+    <span class="prod-tag">Free SymplyATOM2 management tool</span>
+    <span class="prod-tag">AES-256 hardware encryption</span>
+    <span class="prod-tag">LTO WORM</span>
+    <span class="prod-tag">LTFS</span>
+  </div>
+</section>
+
+<!-- LIBRARY -->
+<section class="library reveal" id="library">
+  <div class="products-header">
+    <div>
+      <p class="sec-label">Tape libraries</p>
+      <h2 class="sec-title">SymplyPRO<br><em>XTL Library</em></h2>
+      <p class="sec-desc">LTO automation that loads tapes for you, so backup and archiving run unattended. From a 1U 8-slot unit to a 1,115-slot enterprise system — pick the size you need and add modules to grow.</p>
+    </div>
+    <a href="#contact" class="btn-ghost">Ask about configurations →</a>
+  </div>
+  <div class="lib-grid">
+    <div class="lib-card">
+      <div class="lib-img"><img src="../img/library/xtl-8.webp" alt="SymplyPRO XTL 8 1U LTO tape library" loading="lazy"></div>
+      <div class="prod-num">1U · 8 SLOTS</div>
+      <div class="lib-name">XTL 8</div>
+      <p class="lib-desc">An entry-level library for unattended backup in a small footprint. Ideal for small offices and departments.</p>
+      <dl class="lib-spec">
+        <div><dt>Drives</dt><dd>1 half-height<br>LTO-7 · 8 · 9</dd></div>
+        <div><dt>Max capacity</dt><dd>144TB (LTO-9)</dd></div>
+        <div><dt>Interface</dt><dd>SAS · FC<br>iSCSI · Thunderbolt optional</dd></div>
+      </dl>
+    </div>
+    <div class="lib-card">
+      <div class="lib-img"><img src="../img/library/xtl-24.webp" alt="SymplyPRO XTL 24 2U LTO tape library" loading="lazy"></div>
+      <div class="prod-num">2U · 24 SLOTS</div>
+      <div class="lib-name">XTL 24</div>
+      <p class="lib-desc">A compact 2U library built for unattended overnight backup — for departments and branch offices.</p>
+      <dl class="lib-spec">
+        <div><dt>Drives</dt><dd>1–2 half-height</dd></div>
+        <div><dt>Max capacity</dt><dd>432TB (LTO-9)</dd></div>
+        <div><dt>Interface</dt><dd>SAS · FC<br>iSCSI · Thunderbolt optional</dd></div>
+      </dl>
+    </div>
+    <div class="lib-card">
+      <div class="lib-img"><img src="../img/library/xtl-40.webp" alt="SymplyPRO XTL 40 3U modular LTO tape library" loading="lazy"></div>
+      <div class="prod-num">3U · 40 SLOTS · MODULAR</div>
+      <div class="lib-name">XTL 40</div>
+      <p class="lib-desc">A modular library that stacks up to 640 slots. Start small and grow as you need.</p>
+      <dl class="lib-spec">
+        <div><dt>Drives</dt><dd>3 half-height per module<br>or 1 full-height</dd></div>
+        <div><dt>Max capacity</dt><dd>1.6PB per module<br>up to 25.6PB *</dd></div>
+        <div><dt>Interface</dt><dd>SAS · FC<br>iSCSI · Thunderbolt</dd></div>
+      </dl>
+    </div>
+    <div class="lib-card">
+      <div class="lib-img"><img src="../img/library/xtl-80.webp" alt="SymplyPRO XTL 80 6U modular LTO tape library" loading="lazy"></div>
+      <div class="prod-num">6U · 80 SLOTS · MODULAR</div>
+      <div class="lib-name">XTL 80</div>
+      <p class="lib-desc">Up to 560 slots in a single 42U rack. An enterprise modular library that scales drives and capacity together.</p>
+      <dl class="lib-spec">
+        <div><dt>Drives</dt><dd>6 half-height per module<br>or 3 full-height</dd></div>
+        <div><dt>Max capacity</dt><dd>3.2PB per module<br>up to 22.4PB *</dd></div>
+        <div><dt>Interface</dt><dd>SAS · FC<br>iSCSI · Thunderbolt</dd></div>
+      </dl>
+    </div>
+  </div>
+  <div class="lib-feature">
+    <div class="lib-img"><img src="../img/library/matterhorn.webp" alt="Symply MATTERHORN enterprise LTO tape library" loading="lazy"></div>
+    <div>
+      <div class="prod-num">42U · 48U · ENTERPRISE</div>
+      <div class="lib-name">MATTERHORN</div>
+      <p class="lib-desc">An enterprise library for large archives at broadcasters, data centers and public institutions. Full-height drives, ready for future LTO generations.</p>
+      <dl class="lib-spec">
+        <div><dt>Slots</dt><dd>Up to 1,115 slots (48U)</dd></div>
+        <div><dt>Drives</dt><dd>Up to 24 full-height<br>LTO-8 · 9 · 10</dd></div>
+        <div><dt>Max capacity</dt><dd>44.6PB *</dd></div>
+        <div><dt>Interface</dt><dd>SAS · Fibre Channel</dd></div>
+      </dl>
+    </div>
+  </div>
+  <div class="lib-common">
+    <span class="prod-tag">All slots active — no extra licenses</span>
+    <span class="prod-tag">AES-256 hardware encryption</span>
+    <span class="prod-tag">LTO WORM</span>
+    <span class="prod-tag">LTFS</span>
+    <span class="prod-tag">Web remote management</span>
+    <span class="prod-tag">3-year warranty</span>
+  </div>
+  <p class="lib-note">* Native capacity with 40TB LTO-10 media. Specifications are the manufacturer’s (Symply) and vary by configuration.<br>Compatible with major backup and archive software such as Veeam, Commvault and Archiware P5.</p>
+</section>
+
+<!-- SOLUTION -->
+<section class="solution reveal" id="solution">
+  <p class="sec-label">LTO technology</p>
+  <h2 class="sec-title">Why LTO<br><em>tape?</em></h2>
+  <div class="solution-grid">
+    <div class="solution-img">
+      <img src="../img/solution/lto-capacity.jpg"
+           alt="LTO capacity comparison">
+    </div>
+    <div class="solution-points">
+      <div class="sol-point">
+        <span class="sol-num">01</span>
+        <div>
+          <div class="sol-title">Ransomware-proof</div>
+          <div class="sol-desc">Once a cartridge is ejected from the drive it is completely offline, so it is inherently safe from network-borne threats.</div>
+        </div>
+      </div>
+      <div class="sol-point">
+        <span class="sol-num">02</span>
+        <div>
+          <div class="sol-title">Low cost, high capacity</div>
+          <div class="sol-desc">Far cheaper per GB than disk, flash or cloud, with an archive life of 30 years or more.</div>
+        </div>
+      </div>
+      <div class="sol-point">
+        <span class="sol-num">03</span>
+        <div>
+          <div class="sol-title">3-2-1-1 backup strategy</div>
+          <div class="sol-desc">WORM media and AES-256 encryption support security and compliance requirements.</div>
+        </div>
+      </div>
+      <div class="sol-point">
+        <span class="sol-num">04</span>
+        <div>
+          <div class="sol-title">Big-data archiving</div>
+          <div class="sol-desc">The most cost-effective way to archive large files — video, medical and research data — for the long term.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SOFTWARE -->
+<section class="software reveal" id="software">
+  <p class="sec-label">Metus software</p>
+  <h2 class="sec-title">From recording<br><em>to asset management</em></h2>
+  <p class="reseller-note">Veteran IT is an authorized Metus reseller. We supply genuine licenses and advise on deployment ourselves.</p>
+  <div class="mam-block">
+    <div class="mam-head rev">
+      <div class="mam-img">
+        <img src="../img/software/metus-ingest.webp" alt="Recording multiple channels with Metus INGEST in a broadcast master control room" loading="lazy">
+      </div>
+      <div>
+        <div class="prod-num">CAPTURE · TRANSCODE · STREAM</div>
+        <div class="mam-name">Metus INGEST</div>
+        <p class="mam-lead">Broadcast ingest software that records, transcodes and streams many channels at once. Everything is controlled from one screen, and it runs reliably around the clock without dropping frames.</p>
+        <div class="mam-keys">
+          <div class="mam-key"><div class="mam-key-n">4K</div><div class="mam-key-l">ProRes · XAVC<br>DNxHR recording</div></div>
+          <div class="mam-key"><div class="mam-key-n">24/7</div><div class="mam-key-l">Continuous operation<br>with no dropped frames</div></div>
+          <div class="mam-key"><div class="mam-key-n">NLE</div><div class="mam-key-l">Edit while recording<br>Avid · Premiere · EDIUS</div></div>
+        </div>
+        <a href="#contact" class="btn-primary">Ask about deployment</a>
+      </div>
+    </div>
+    <div class="mam-grid">
+      <div class="mam-feat">
+        <div class="mam-feat-n">01</div>
+        <div class="mam-feat-t">Multi-channel, multi-format recording</div>
+        <div class="mam-feat-d">Record SDI, HDMI, NDI and IP inputs on many channels at once, and record one input in several formats and resolutions. Supports capture cards from AJA, Blackmagic, Bluefish444, Magewell, DELTACAST and more.</div>
+      </div>
+      <div class="mam-feat">
+        <div class="mam-feat-n">02</div>
+        <div class="mam-feat-t">Wide codec support · 4K</div>
+        <div class="mam-feat-d">XDCAM, XAVC, AVC-Intra, ProRes, DNxHD/HR, H.264, H.265, AV1, JPEG2000 and more. Records four channels of 4K ProRes or DNxHR at once on the CPU alone.</div>
+      </div>
+      <div class="mam-feat">
+        <div class="mam-feat-n">03</div>
+        <div class="mam-feat-t">Timecode · multicam sync</div>
+        <div class="mam-feat-d">Reads LTC and VITC timecode into the files and automatically lines up multi-camera recordings on one timeline. Timecode breaks are detected too.</div>
+      </div>
+      <div class="mam-feat">
+        <div class="mam-feat-n">04</div>
+        <div class="mam-feat-t">Edit while recording</div>
+        <div class="mam-feat-d">Start editing in Avid, Premiere or EDIUS before the recording ends. Enter metadata while recording; Avid Interplay check-in supported.</div>
+      </div>
+      <div class="mam-feat">
+        <div class="mam-feat-n">05</div>
+        <div class="mam-feat-t">Automatic file management</div>
+        <div class="mam-feat-d">Names files by rule and splits them by time or size without losing frames. Moves files to other storage by rule, or records straight to network storage.</div>
+      </div>
+      <div class="mam-feat">
+        <div class="mam-feat-n">06</div>
+        <div class="mam-feat-t">Streaming · scheduling · remote control</div>
+        <div class="mam-feat-d">SRT, UDP, RTP and RTMP output plus YouTube Live. Scheduled recording, video router control, and remote operation from a web controller, Stream Deck or REST API.</div>
+      </div>
+    </div>
+    <div class="mam-uses">
+      <span class="mam-uses-l">Used in</span>
+      <span class="prod-tag">Broadcast studios · master control</span>
+      <span class="prod-tag">Media monitoring</span>
+      <span class="prod-tag">Archive digitization</span>
+      <span class="prod-tag">Research labs · defense test ranges</span>
+    </div>
+  </div>
+  <div class="mam-block">
+    <div class="mam-head">
+      <div class="mam-img">
+        <img src="../img/software/metus-mam.webp" alt="Managing video assets in Metus MAM" loading="lazy">
+      </div>
+      <div>
+        <div class="prod-num">MEDIA ASSET MANAGEMENT</div>
+        <div class="mam-name">Metus MAM</div>
+        <p class="mam-lead">An enterprise media asset management (MAM) system that ingests, searches, transcodes and protects video assets in one place. Drag and drop files to register them; AI reads on-screen text, speech and faces so you can jump straight to the scene you need.</p>
+        <div class="mam-keys">
+          <div class="mam-key"><div class="mam-key-n">AI</div><div class="mam-key-l">OCR · speech-to-text<br>face recognition</div></div>
+          <div class="mam-key"><div class="mam-key-n">NLE</div><div class="mam-key-l">Premiere · EDIUS<br>Vegas plugins</div></div>
+          <div class="mam-key"><div class="mam-key-n">500+</div><div class="mam-key-l">customers<br>worldwide</div></div>
+        </div>
+        <a href="#contact" class="btn-primary">Ask about deployment</a>
+      </div>
+    </div>
+    <div class="mam-grid">
+      <div class="mam-feat">
+        <div class="mam-feat-n">01</div>
+        <div class="mam-feat-t">AI search</div>
+        <div class="mam-feat-d">AI recognizes on-screen text (OCR), dialogue (speech-to-text), faces and scenes. Find footage by line, person or scene without tagging metadata by hand.</div>
+      </div>
+      <div class="mam-feat">
+        <div class="mam-feat-n">02</div>
+        <div class="mam-feat-t">Metadata · search</div>
+        <div class="mam-feat-d">Create unlimited metadata fields, then search from a single box or combine conditions. Save frequent searches, or search by image.</div>
+      </div>
+      <div class="mam-feat">
+        <div class="mam-feat-n">03</div>
+        <div class="mam-feat-t">Auto-transcoding · many formats</div>
+        <div class="mam-feat-d">Supports broadcast formats such as MXF, XDCAM, MOV and MP4 and codecs such as ProRes, H.264 and AVC-Intra, and transcodes automatically to the format you need.</div>
+      </div>
+      <div class="mam-feat">
+        <div class="mam-feat-n">04</div>
+        <div class="mam-feat-t">NLE integration</div>
+        <div class="mam-feat-d">Plugins for Premiere Pro, EDIUS and Vegas let editors find and import assets without leaving the editor.</div>
+      </div>
+      <div class="mam-feat">
+        <div class="mam-feat-n">05</div>
+        <div class="mam-feat-t">Fine-grained permissions</div>
+        <div class="mam-feat-d">Grant play, edit, download and delete rights per user — down to project, folder, file and metadata field.</div>
+      </div>
+      <div class="mam-feat">
+        <div class="mam-feat-n">06</div>
+        <div class="mam-feat-t">Audit log · recovery</div>
+        <div class="mam-feat-d">Every action is logged: who did what, and when. Deleted items can be restored from the trash, and versioning lets you roll back changes.</div>
+      </div>
+    </div>
+    <div class="mam-uses">
+      <span class="mam-uses-l">Used in</span>
+      <span class="prod-tag">Broadcasters</span>
+      <span class="prod-tag">Enterprise · public sector · education</span>
+      <span class="prod-tag">Healthcare (DICOM · HL7)</span>
+      <span class="prod-tag">Post-production</span>
+      <span class="prod-tag">News · media monitoring</span>
+      <span class="prod-tag">Telecom · IPTV</span>
+    </div>
+  </div>
+</section>
+
+<!-- TAPEVAULT -->
+<section class="tapevault reveal" id="tapevault">
+  <div class="tv-header">
+    <div>
+      <p class="sec-label">Our own software</p>
+      <h2 class="sec-title">TapeVault<br><em>LTO Archive</em></h2>
+      <p class="sec-desc">An LTO tape archive manager for Windows and macOS, developed in-house by Veteran IT. Complex tape management made simple with an intuitive GUI.</p>
+    </div>
+    <a href="https://tapevault.net/" class="btn-primary" target="_top" style="align-self:flex-start;white-space:nowrap;">Official website →</a>
+  </div>
+
+  <div class="tv-screenshot">
+    <span class="tv-screenshot-tag">// TAPEVAULT UI</span>
+    <img src="../img/screen-app.png?v=2" alt="TapeVault screenshot — tape archive management">
+  </div>
+
+  <div class="tv-grid">
+    <div class="tv-feature">
+      <div class="tv-icon">📼</div>
+      <div class="tv-feat-title">Automatic LTO drive detection</div>
+      <div class="tv-feat-desc">Detects LTFS drives from LTO-5 to LTO-9 automatically. Write, verify and eject from a single screen.</div>
+    </div>
+    <div class="tv-feature">
+      <div class="tv-icon">🖼️</div>
+      <div class="tv-feat-title">Automatic FFmpeg thumbnails</div>
+      <div class="tv-feat-desc">Creates thumbnails for the video files on each tape with FFmpeg, so you can check and find content quickly.</div>
+    </div>
+    <div class="tv-feature">
+      <div class="tv-icon">🔍</div>
+      <div class="tv-feat-title">Search every tape</div>
+      <div class="tv-feat-desc">Full-text search across every tape you own. Find the file you need among thousands of tapes in an instant.</div>
+    </div>
+    <div class="tv-feature">
+      <div class="tv-icon">💻</div>
+      <div class="tv-feat-title">Windows · macOS desktop app</div>
+      <div class="tv-feat-desc">Runs right on Windows PCs and Macs — no server needed. Ready to use as soon as it is installed.</div>
+    </div>
+    <div class="tv-feature">
+      <div class="tv-icon">📁</div>
+      <div class="tv-feat-title">Project-based archiving</div>
+      <div class="tv-feat-desc">Organize tape archives by folder and project — built around broadcast and video production workflows.</div>
+    </div>
+    <div class="tv-feature">
+      <div class="tv-icon">☁️</div>
+      <div class="tv-feat-title">Autoloader · library support</div>
+      <div class="tv-feat-desc">Controls tape autoloaders and libraries (higher plans). Automate large archives with no limit on the number of drives.</div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact reveal" id="contact">
+  <div class="contact-info">
+    <div>
+      <p class="sec-label">Contact</p>
+      <h2 class="sec-title">Start your<br><em>project</em></h2>
+    </div>
+    <p class="sec-desc">LTO drives, backup architecture design, tape library deployments — every inquiry is welcome, including from outside Korea. Please tell us which country you are in.</p>
+    <div style="display:flex;flex-direction:column;gap:12px;">
+      <div style="font-family:var(--ff-mono);font-size:11px;letter-spacing:0.1em;color:var(--cyan);">// VETERAN IT</div>
+      <div style="font-size:13px;color:var(--gray);line-height:2;">
+        Veteran IT Co., Ltd.<br>
+        LTO drives · tape libraries · data backup solutions
+      </div>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:14px;margin-top:8px;">
+      <div style="display:flex;align-items:flex-start;gap:12px;">
+        <span style="font-family:var(--ff-mono);font-size:10px;letter-spacing:0.12em;color:var(--cyan);padding-top:2px;flex-shrink:0;">TEL</span>
+        <a href="tel:+82-10-3332-7346" style="font-size:13px;color:var(--gray);text-decoration:none;">+82 10-3332-7346</a>
+      </div>
+      <div style="display:flex;align-items:flex-start;gap:12px;">
+        <span style="font-family:var(--ff-mono);font-size:10px;letter-spacing:0.12em;color:var(--cyan);padding-top:2px;flex-shrink:0;">MAIL</span>
+        <a href="mailto:xantus@naver.com" style="font-size:13px;color:var(--gray);text-decoration:none;transition:color .2s;" onmouseover="this.style.color='var(--cyan)'" onmouseout="this.style.color='var(--gray)'">xantus@naver.com</a>
+      </div>
+      <div style="display:flex;align-items:flex-start;gap:12px;">
+        <span style="font-family:var(--ff-mono);font-size:10px;letter-spacing:0.12em;color:var(--cyan);padding-top:2px;flex-shrink:0;">ADDR</span>
+        <span style="font-size:13px;color:var(--gray);line-height:1.7;">Room 202 (25A), 2F, Jungang Bldg.<br>275 Seocho-daero, Seocho-gu, Seoul, Republic of Korea</span>
+      </div>
+    </div>
+  </div>
+  <form class="contact-form" novalidate>
+    <input type="text" name="_honey" class="form-hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <div class="form-row">
+      <div class="field">
+        <label for="f-name">Name *</label>
+        <input id="f-name" name="Name" type="text" placeholder="Your name" required>
+      </div>
+      <div class="field">
+        <label for="f-org">Company · organization</label>
+        <input id="f-org" name="Company" type="text" placeholder="Company name">
+      </div>
+    </div>
+    <div class="form-row">
+      <div class="field">
+        <label for="f-phone">Phone</label>
+        <input id="f-phone" name="Phone" type="tel" placeholder="+00 000 0000 0000">
+      </div>
+      <div class="field">
+        <label for="f-email">Email *</label>
+        <input id="f-email" name="email" type="email" placeholder="hello@example.com" required>
+      </div>
+    </div>
+    <div class="field">
+      <label for="f-country">Country *</label>
+      <input id="f-country" name="Country" type="text" placeholder="e.g. Japan, Vietnam, United States" autocomplete="country-name" required>
+    </div>
+    <div class="form-row">
+      <div class="field">
+        <label for="f-type">Inquiry type</label>
+        <select id="f-type" name="Inquiry type">
+          <option>Purchase · quote</option>
+          <option>Product · configuration advice</option>
+          <option>Technical support · service</option>
+          <option>Other</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="f-item">Product of interest</label>
+        <select id="f-item" name="Product of interest">
+          <option value="">Select…</option>
+          <option>LTO drive (desktop · rackmount)</option>
+          <option>Tape libraries</option>
+          <option>Metus software (INGEST · MAM)</option>
+          <option>TapeVault</option>
+          <option>LTO tape media</option>
+          <option>Other · not sure yet</option>
+        </select>
+      </div>
+    </div>
+
+    <p class="form-sub">// Your setup — fill in whatever you know. It helps us recommend the right connection and configuration.</p>
+    <div class="form-row">
+      <div class="field">
+        <label for="f-os">Host computer OS</label>
+        <select id="f-os" name="OS">
+          <option value="">Select…</option>
+          <option>Windows</option>
+          <option>macOS</option>
+          <option>Linux</option>
+          <option>Windows Server</option>
+          <option>Not sure · several</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="f-osver">OS version</label>
+        <input id="f-osver" name="OS version" type="text" placeholder="e.g. Windows 11 / macOS 15 Sequoia">
+      </div>
+    </div>
+    <div class="field" id="f-pc-row" hidden>
+      <label for="f-pc">Computer type</label>
+      <select id="f-pc" name="Computer type">
+        <option value="">Select…</option>
+        <option>Desktop · workstation</option>
+        <option>Laptop</option>
+        <option>Server</option>
+        <option>Not sure</option>
+      </select>
+    </div>
+    <div class="form-row" id="f-mac-row" hidden>
+      <div class="field">
+        <label for="f-mac">Mac type</label>
+        <select id="f-mac" name="Mac type">
+          <option value="">Select…</option>
+          <option>Apple silicon (M1–M4)</option>
+          <option>Intel Mac</option>
+          <option>Not sure</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="f-macmodel">Mac model</label>
+        <input id="f-macmodel" name="Mac model" type="text" placeholder="e.g. Mac Studio 2023, MacBook Pro 14">
+      </div>
+    </div>
+    <div class="form-row">
+      <div class="field">
+        <label for="f-port">Connection</label>
+        <select id="f-port" name="Connection" aria-describedby="f-port-hint">
+          <option value="">Select…</option>
+          <option value="SAS">SAS (desktop · server)</option>
+          <option value="Thunderbolt · USB4">Thunderbolt · USB4 (laptop · Mac)</option>
+          <option value="Fibre Channel">Fibre Channel</option>
+          <option value="Network (Ethernet)">Network (Ethernet)</option>
+          <option value="Not sure · please recommend">Not sure · please recommend</option>
+        </select>
+        <p class="field-hint" id="f-port-hint" aria-live="polite"></p>
+      </div>
+      <div class="field">
+        <label for="f-size">Data to archive</label>
+        <select id="f-size" name="Data size">
+          <option value="">Select…</option>
+          <option>Under 10TB</option>
+          <option>10 ~ 50TB</option>
+          <option>50 ~ 200TB</option>
+          <option>200TB or more</option>
+          <option>Not sure</option>
+        </select>
+      </div>
+    </div>
+    <div class="form-row">
+      <div class="field">
+        <label for="f-qty">Quantity</label>
+        <input id="f-qty" name="Quantity" type="text" placeholder="e.g. 1 drive, 20 tapes">
+      </div>
+      <div class="field">
+        <label for="f-when">Timeline</label>
+        <select id="f-when" name="Timeline">
+          <option value="">Select…</option>
+          <option>Urgent (within 2 weeks)</option>
+          <option>Within 1 month</option>
+          <option>Within 3 months</option>
+          <option>Still planning budget · schedule</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="field">
+      <label for="f-msg">Message *</label>
+      <textarea id="f-msg" name="Message" placeholder="Tell us what you need.
+e.g. current equipment (drive model, backup software), tape generation, preferred backup method, installation site" required></textarea>
+    </div>
+    <p class="form-note">Prices change often with exchange rates and stock, so we don’t list them here. Contact us for an up-to-date quote for your configuration.</p>
+    <button class="form-submit" type="submit">Send</button>
+    <p class="form-status" role="status" aria-live="polite"></p>
+  </form>
+</section>
+
+<!-- 휴대폰: 화면 아래 고정 문의 버튼 -->
+<div class="mbar" id="mbar">
+  <a href="tel:+82-10-3332-7346" class="mbar-call" data-track="contact_tel_bar">☎ Call us</a>
+  <a href="#contact" class="mbar-ask" data-track="contact_cta_bar">Get a quote</a>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-left">
+    <div class="footer-logo">
+      <img src="../logo.png" alt="Veteran IT logo">
+      <span class="footer-logo-name">VETERAN IT · Seoul, Korea · Authorized Symply · Metus reseller</span>
+    </div>
+    <p class="footer-copy">© 2025 Veteran IT Co., Ltd.. All rights reserved. · 2F #202, Jungang Bldg., 275 Seocho-daero, Seocho-gu, Seoul, Korea · Tel. +82 10-3332-7346 · xantus@naver.com</p>
+  </div>
+  <div class="footer-right">
+    <ul class="footer-links">
+      <li><a href="#about" target="_top">About</a></li>
+      <li><a href="#products" target="_top">Products</a></li>
+      <li><a href="#library" target="_top">Libraries</a></li>
+      <li><a href="#solution" target="_top">Why LTO</a></li>
+      <li><a href="#contact" target="_top">Contact</a></li>
+    </ul>
+  </div>
+</footer>
+
+<script>
+// 휴대폰: Jump to section · 제품 옆으로 넘기기 · 상세 설명 접기 (PC 화면은 그대로)
+(function () {
+  document.documentElement.classList.add('js');
+  const small = matchMedia('(max-width: 900px)');
+  // 상세 설명 접기
+  const folds = [];
+  document.querySelectorAll('.mam-feat, .tv-feature, .sol-point, .spec-row:not(.two) .spec-cell').forEach(el => {
+    const t = el.querySelector('.mam-feat-t, .tv-feat-title, .sol-title, .spec-cell-t');
+    const d = el.querySelector('.mam-feat-d, .tv-feat-desc, .sol-desc, .spec-cell-d');
+    if (!t || !d) return;
+    el.classList.add('fold'); t.classList.add('fold-t'); d.classList.add('fold-d');
+    const toggle = () => { if (small.matches) t.setAttribute('aria-expanded', el.classList.toggle('open')); };
+    t.addEventListener('click', toggle);
+    t.addEventListener('keydown', e => { if (small.matches && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); toggle(); } });
+    folds.push([el, t]);
+  });
+  // 제품 옆으로 넘기기: 몇 번째 카드인지 점과 숫자로 보인다
+  const grids = [...document.querySelectorAll('.lib-grid')];
+  grids.forEach(g => {
+    const cards = [...g.children], bar = document.createElement('div');
+    bar.className = 'swipe-bar'; bar.setAttribute('aria-hidden', 'true');
+    bar.innerHTML = cards.map(() => '<i></i>').join('') + '<span></span>';
+    g.after(bar);
+    const show = () => {
+      const end = g.scrollLeft + g.clientWidth >= g.scrollWidth - 4;
+      let n = 0;
+      cards.forEach((c, i) => { if (c.offsetLeft - cards[0].offsetLeft <= g.scrollLeft + c.offsetWidth / 2) n = i; });
+      if (end && g.scrollLeft > 0) n = cards.length - 1;
+      bar.querySelectorAll('i').forEach((x, i) => x.classList.toggle('on', i === n));
+      bar.lastChild.textContent = (n ? '' : 'Swipe → ') + (n + 1) + ' / ' + cards.length;
+    };
+    g.addEventListener('scroll', show, { passive: true }); show();
+  });
+  function mode() {
+    folds.forEach(([el, t]) => {
+      if (small.matches) { t.setAttribute('role', 'button'); t.tabIndex = 0; t.setAttribute('aria-expanded', el.classList.contains('open')); }
+      else ['role', 'tabindex', 'aria-expanded'].forEach(a => t.removeAttribute(a));
+    });
+    grids.forEach(g => { if (small.matches) g.tabIndex = 0; else g.removeAttribute('tabindex'); });
+  }
+  small.addEventListener('change', mode); mode();
+  // 지금 보는 구역 표시
+  const jump = document.getElementById('jump'), links = [...jump.children];
+  if ('IntersectionObserver' in window) {
+    const io = new IntersectionObserver(es => es.forEach(e => {
+      if (!e.isIntersecting) return;
+      links.forEach(a => {
+        const on = a.hash === '#' + e.target.id;
+        a.classList.toggle('on', on);
+        if (on) { a.setAttribute('aria-current', 'true'); jump.scrollTo({ left: a.offsetLeft - (jump.clientWidth - a.offsetWidth) / 2, behavior: 'smooth' }); }
+        else a.removeAttribute('aria-current');
+      });
+    }), { rootMargin: '-30% 0px -69% 0px' });
+    document.querySelectorAll('section').forEach(x => io.observe(x));
+  }
+})();
+
+// Scroll reveal
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      e.target.classList.add('visible');
+      observer.unobserve(e.target);
+    }
+  });
+}, { threshold: 0.1 });
+
+document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+// Contact form -> email (FormSubmit)
+const contactForm = document.querySelector('.contact-form');
+contactForm.addEventListener('submit', async e => {
+  e.preventDefault();
+  const btn = contactForm.querySelector('.form-submit');
+  const status = contactForm.querySelector('.form-status');
+  if (!contactForm.checkValidity()) {
+    status.className = 'form-status err';
+    status.textContent = 'Please fill in your name, email, country and message.';
+    contactForm.reportValidity();
+    return;
+  }
+  btn.disabled = true;
+  btn.textContent = 'Sending...';
+  status.className = 'form-status';
+  status.textContent = '';
+  try {
+    const body = Object.fromEntries(new FormData(contactForm));
+    for (const k of Object.keys(body)) if (k !== '_honey' && !String(body[k]).trim()) delete body[k];   // 비운 칸은 메일에서 뺀다
+    if (body['OS'] !== 'macOS') { delete body['Mac type']; delete body['Mac model']; }
+    if (!pcOs()) delete body['Computer type'];
+    body._subject = '[Veteran IT website · EN] ' + (body['Inquiry type'] || '') + ' · ' + (body['Company'] || body['Name']) + (body['Country'] ? ' (' + body['Country'] + ')' : '') + ' inquiry';
+    body._template = 'table';
+    const res = await fetch('https://formsubmit.co/ajax/xantus@naver.com', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+      body: JSON.stringify(body)
+    });
+    const data = await res.json().catch(() => ({}));
+    if (!res.ok || String(data.success) !== 'true') throw new Error(data.message || res.status);
+    contactForm.reset();
+    if (window.vitTrack) vitTrack('contact_submit');
+    // Google 광고 전환: 문의가 실제로 접수됐을 때만 (감사 페이지가 따로 없어서 여기서 보낸다)
+    if (window.gtag) gtag('event', 'conversion', { 'send_to': 'AW-18105716207/EbPlCJmikZ8cEO-bvblD', 'value': 1.0, 'currency': 'KRW' });
+    status.className = 'form-status ok';
+    status.textContent = 'Thank you — your inquiry has been received. We’ll get back to you soon.';
+  } catch (err) {
+    status.className = 'form-status err';
+    status.textContent = 'Sending failed. Please contact us by phone (+82 10-3332-7346) or email (xantus@naver.com).';
+  } finally {
+    btn.disabled = false;
+    btn.textContent = 'Send';
+  }
+});
+
+// 문의 폼: macOS 를 고르면 Mac type·모델 칸을 보인다
+const osSel = document.getElementById('f-os'), macRow = document.getElementById('f-mac-row');
+const osVer = document.getElementById('f-osver');
+osSel.addEventListener('change', () => {
+  macRow.hidden = osSel.value !== 'macOS';
+  pcRow.hidden = !pcOs();
+  if (pcRow.hidden) pcSel.value = '';
+  osVer.placeholder = osSel.value === 'macOS' ? 'e.g. macOS 15 Sequoia, 14 Sonoma'
+    : osSel.value === 'Linux' ? 'e.g. Ubuntu 24.04, Rocky Linux 9'
+    : osSel.value === 'Windows Server' ? 'e.g. Windows Server 2022'
+    : osSel.value === 'Windows' ? 'e.g. Windows 11, Windows 10' : 'e.g. Windows 11 / macOS 15 Sequoia';
+});
+
+// 문의 폼: 컴퓨터에 맞는 Connection을 권장한다 (Desktop·Server = SAS, Laptop·Mac = Thunderbolt)
+const pcSel = document.getElementById('f-pc'), pcRow = document.getElementById('f-pc-row');
+const portSel = document.getElementById('f-port'), portHint = document.getElementById('f-port-hint');
+const TB = 'Thunderbolt · USB4';
+[...portSel.options].forEach(o => { o.dataset.label = o.textContent; });
+function pcOs() { return osSel.value === 'Windows' || osSel.value === 'Linux'; }
+function updatePort() {
+  const os = osSel.value, pc = pcSel.value, port = portSel.value;
+  const laptop = pc === 'Laptop', desktop = pc.startsWith('Desktop'), server = pc === 'Server' || os === 'Windows Server';
+  const best = laptop || os === 'macOS' ? TB : desktop || server ? 'SAS' : '';
+  [...portSel.options].forEach(o => {
+    o.textContent = best && o.value === best ? o.value + ' — recommended' : o.dataset.label;
+  });
+  let hint = '';
+  if (laptop && port === 'SAS') hint = 'A laptop can’t take a SAS card, so we recommend Thunderbolt.';
+  else if (laptop) hint = 'We recommend Thunderbolt for laptops. Not every USB-C port is Thunderbolt — put your laptop model in the message and we’ll check.';
+  else if (os === 'macOS') hint = 'We recommend Thunderbolt for Macs.';
+  else if (desktop) hint = 'We recommend SAS for desktops. It needs a SAS card (PCIe); if you don’t have one, we’ll include it in the quote.';
+  else if (server) hint = 'We recommend SAS for servers. If you don’t have a SAS card, we’ll include one in the quote.';
+  else if (pcOs()) hint = 'We recommend SAS for desktops and Thunderbolt for laptops.';
+  portHint.textContent = hint;
+}
+[osSel, pcSel, portSel].forEach(el => el.addEventListener('change', updatePort));
+contactForm.addEventListener('reset', () => setTimeout(() => osSel.dispatchEvent(new Event('change'))));
+
+// 휴대폰 고정 버튼: 문의 섹션이 화면에 있으면 숨긴다 (폼을 가리지 않게)
+const mbar = document.getElementById('mbar');
+if (mbar && 'IntersectionObserver' in window) {
+  new IntersectionObserver(es => es.forEach(e => mbar.classList.toggle('hide', e.isIntersecting)), { threshold: 0.05 })
+    .observe(document.getElementById('contact'));
+}
+
+// 광고 주소가 #library?n_media=… 처럼 섹션 뒤에 꼬리표가 붙어 와도 그 섹션으로 이동
+(function () {
+  const h = location.hash;
+  if (h.includes('?')) {
+    const el = document.getElementById(h.slice(1, h.indexOf('?')));
+    if (el) {
+      const go = () => el.scrollIntoView({ behavior: 'auto' });
+      if (document.readyState === 'complete') setTimeout(go, 0); else window.addEventListener('load', () => setTimeout(go, 0));
+    }
+  }
+})();
+
+// 언어 버튼: 고른 언어를 기억한다 (다음 방문 때 자동 이동 기준)
+document.querySelectorAll('a[data-lang]').forEach(a => a.addEventListener('click', () => {
+  try { localStorage.setItem('vit-lang', a.dataset.lang); } catch (e) {}
+}));
+
+// Nav anchor scroll (iframe-safe)
+document.querySelectorAll('a[href^="#"]').forEach(a => {
+  a.addEventListener('click', e => {
+    const id = a.getAttribute('href').slice(1);
+    const el = document.getElementById(id);
+    if (el) {
+      e.preventDefault();
+      el.scrollIntoView({ behavior: 'smooth' });
+    }
+  });
+});
+</script>
+<script src="../track.js?v=2" defer></script>
+</body>
+</html>

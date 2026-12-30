@@ -6,6 +6,24 @@
 <title>베테랑아이티 | LTO 드라이브 & 데이터 백업 솔루션</title>
 <meta name="description" content="SymplyPRO LTO 드라이브, 테이프 라이브러리, Metus 미디어 소프트웨어 공식 리셀러. 방송·공공기관·의료 데이터 백업과 아카이브 구성 상담, 견적 문의는 베테랑아이티.">
 <link rel="canonical" href="https://veteranit.co.kr/">
+<link rel="alternate" hreflang="ko" href="https://veteranit.co.kr/">
+<link rel="alternate" hreflang="en" href="https://veteranit.co.kr/en/">
+<link rel="alternate" hreflang="x-default" href="https://veteranit.co.kr/">
+<!-- 영어판 en/index.html 은 이 파일에서 만든다: 이 파일을 고친 뒤 python tools/build_en.py 를 실행하고 en/ 도 함께 커밋 -->
+<!-- lang-redirect: 브라우저 언어에 한국어가 없는 방문자는 영어판으로 (검색 로봇 제외, 언어 버튼으로 고른 것은 기억) -->
+<script>
+(function () {
+  try {
+    var q = location.search, pick = localStorage.getItem('vit-lang');
+    if (/[?&]lang=ko\b/.test(q)) { localStorage.setItem('vit-lang', 'ko'); return; }
+    if (pick === 'ko' || /bot|crawl|spider|slurp|yeti|daum|lighthouse|headless|preview/i.test(navigator.userAgent)) return;
+    var langs = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || ''];
+    var ko = langs.some(function (l) { return /^ko\b/i.test(l); });
+    if (pick === 'en' || !ko) location.replace('/en/' + q + location.hash);
+  } catch (e) {}
+})();
+</script>
+<!-- /lang-redirect -->
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="베테랑아이티">
 <meta property="og:title" content="베테랑아이티 | LTO 드라이브 & 데이터 백업 솔루션">
@@ -1280,10 +1298,18 @@ nav {
   transition: background .2s !important;
 }
 .nav-cta:hover { background: var(--cyan2) !important; }
+.nav-links a.nav-lang {
+  font-family: var(--ff-mono); font-size: 11px; letter-spacing: 0.08em; text-transform: none;
+  color: var(--white); border: 1px solid var(--border); padding: 7px 10px;
+}
+.nav-links a.nav-lang:hover { border-color: var(--cyan); color: var(--cyan); }
+.nav-links a, .nav-logo-text { white-space: nowrap; }
+@media (max-width: 1240px) { nav { padding: 0 32px; } .nav-links { gap: 18px; } .nav-links a { letter-spacing: 0.06em; } }
 @media (max-width: 900px) {
   nav { padding: 0 24px; }
   .nav-links { gap: 16px; }
   .nav-links li:not(:last-child) { display: none; }
+  .nav-links li.nav-lang-li { display: block; }
   body { padding-bottom: calc(60px + env(safe-area-inset-bottom)); }
   .mbar {
     display: grid; grid-template-columns: 1fr 1fr; position: fixed; left: 0; right: 0; bottom: 0; z-index: 150;
@@ -1378,6 +1404,7 @@ nav {
     <li><a href="#library">라이브러리</a></li>
     <li><a href="#solution">솔루션</a></li>
     <li><a href="#tapevault">TapeVault</a></li>
+    <li class="nav-lang-li"><a href="/en/" class="nav-lang" data-lang="en" hreflang="en" lang="en" aria-label="English">EN</a></li>
     <li><a href="#contact" class="nav-cta">문의하기</a></li>
   </ul>
 </nav>
@@ -2331,6 +2358,11 @@ if (mbar && 'IntersectionObserver' in window) {
     }
   }
 })();
+
+// 언어 버튼: 고른 언어를 기억한다 (다음 방문 때 자동 이동 기준)
+document.querySelectorAll('a[data-lang]').forEach(a => a.addEventListener('click', () => {
+  try { localStorage.setItem('vit-lang', a.dataset.lang); } catch (e) {}
+}));
 
 // Nav anchor scroll (iframe-safe)
 document.querySelectorAll('a[href^="#"]').forEach(a => {
