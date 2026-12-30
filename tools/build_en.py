@@ -29,6 +29,28 @@ FIXED = [
      '<a href="/?lang=ko" class="nav-lang" data-lang="ko" hreflang="ko" lang="ko" aria-label="Korean">한국어</a>'),
     # TapeVault 공식 사이트는 영어 화면으로 (tapevault.net 은 ?lang=en 으로 언어를 고정)
     ('href="https://tapevault.net/"', 'href="https://tapevault.net/?lang=en"'),
+    # 영어판에만: TapeVault 해외 구매 안내
+    ('공식 홈페이지 →</a>\n  </div>\n',
+     '공식 홈페이지 →</a>\n  </div>\n'
+     '  <div class="tv-global">\n'
+     '    <div>\n'
+     '      <div class="tv-global-t">// AVAILABLE WORLDWIDE</div>\n'
+     '      <p class="tv-global-d">TapeVault is sold outside Korea too. Start with a free 1-month trial license — every feature, no credit card — then buy an annual license. Need an invoice, a quote for several licenses, or help paying from abroad? Contact us.</p>\n'
+     '    </div>\n'
+     '    <div class="tv-global-btns">\n'
+     '      <a href="https://tapevault.net/?lang=en#pricing" class="btn-primary" target="_top" data-track="tv_trial_en">Free 1-month trial →</a>\n'
+     '      <a href="#contact" class="btn-ghost" data-track="tv_buy_contact_en">Ask about purchasing</a>\n'
+     '    </div>\n'
+     '  </div>\n'),
+    ('</style>\n',
+     '.tv-global { display: flex; align-items: center; justify-content: space-between; gap: 32px; margin: 0 0 48px; padding: 28px 32px;\n'
+     '  border: 1px solid rgba(0,198,255,0.45); background: linear-gradient(90deg, rgba(0,198,255,0.08), rgba(26,94,184,0.05)); }\n'
+     '.tv-global-t { font-family: var(--ff-mono); font-size: 11px; letter-spacing: 0.15em; color: var(--cyan); margin-bottom: 10px; }\n'
+     '.tv-global-d { font-size: 15px; line-height: 1.75; color: var(--white); max-width: 680px; }\n'
+     '.tv-global-btns { display: flex; gap: 12px; flex-shrink: 0; flex-wrap: wrap; }\n'
+     '.tv-global-btns a { white-space: nowrap; }\n'
+     '@media (max-width: 900px) { .tv-global { flex-direction: column; align-items: flex-start; padding: 24px 20px; margin-bottom: 32px; } }\n'
+     '</style>\n'),
     # 해외 문의: 나라 칸을 더한다
     ('placeholder="hello@example.com" required>\n      </div>\n    </div>\n',
      'placeholder="hello@example.com" required>\n      </div>\n    </div>\n'

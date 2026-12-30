@@ -1372,6 +1372,13 @@ nav {
   .js .fold .mam-feat-n, .js .fold .sol-num, .js .fold .tv-icon { display: none; }
 }
 
+.tv-global { display: flex; align-items: center; justify-content: space-between; gap: 32px; margin: 0 0 48px; padding: 28px 32px;
+  border: 1px solid rgba(0,198,255,0.45); background: linear-gradient(90deg, rgba(0,198,255,0.08), rgba(26,94,184,0.05)); }
+.tv-global-t { font-family: var(--ff-mono); font-size: 11px; letter-spacing: 0.15em; color: var(--cyan); margin-bottom: 10px; }
+.tv-global-d { font-size: 15px; line-height: 1.75; color: var(--white); max-width: 680px; }
+.tv-global-btns { display: flex; gap: 12px; flex-shrink: 0; flex-wrap: wrap; }
+.tv-global-btns a { white-space: nowrap; }
+@media (max-width: 900px) { .tv-global { flex-direction: column; align-items: flex-start; padding: 24px 20px; margin-bottom: 32px; } }
 </style>
 </head>
 <body>
@@ -1935,6 +1942,16 @@ nav {
       <p class="sec-desc">An LTO tape archive manager for Windows and macOS, developed in-house by Veteran IT. Complex tape management made simple with an intuitive GUI.</p>
     </div>
     <a href="https://tapevault.net/?lang=en" class="btn-primary" target="_top" style="align-self:flex-start;white-space:nowrap;">Official website →</a>
+  </div>
+  <div class="tv-global">
+    <div>
+      <div class="tv-global-t">// AVAILABLE WORLDWIDE</div>
+      <p class="tv-global-d">TapeVault is sold outside Korea too. Start with a free 1-month trial license — every feature, no credit card — then buy an annual license. Need an invoice, a quote for several licenses, or help paying from abroad? Contact us.</p>
+    </div>
+    <div class="tv-global-btns">
+      <a href="https://tapevault.net/?lang=en#pricing" class="btn-primary" target="_top" data-track="tv_trial_en">Free 1-month trial →</a>
+      <a href="#contact" class="btn-ghost" data-track="tv_buy_contact_en">Ask about purchasing</a>
+    </div>
   </div>
 
   <div class="tv-screenshot">
