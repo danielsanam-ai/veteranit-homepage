@@ -27,6 +27,8 @@ FIXED = [
     ('src="./', 'src="../'),
     ('<a href="/en/" class="nav-lang" data-lang="en" hreflang="en" lang="en" aria-label="English">EN</a>',
      '<a href="/?lang=ko" class="nav-lang" data-lang="ko" hreflang="ko" lang="ko" aria-label="Korean">한국어</a>'),
+    # TapeVault 공식 사이트는 영어 화면으로 (tapevault.net 은 ?lang=en 으로 언어를 고정)
+    ('href="https://tapevault.net/"', 'href="https://tapevault.net/?lang=en"'),
     # 해외 문의: 나라 칸을 더한다
     ('placeholder="hello@example.com" required>\n      </div>\n    </div>\n',
      'placeholder="hello@example.com" required>\n      </div>\n    </div>\n'
